@@ -1,0 +1,12 @@
+# For development, used on top of docker-compose.yml: builds the images from source and opens MongoDB to this computer.
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+services:
+  frontend:
+    build: ./frontend
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+  mongodb:
+    ports:
+      - "127.0.0.1:27017:27017"

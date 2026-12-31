@@ -1,0 +1,900 @@
+{
+ "version": "c66be6c4e860cad2de0f84b5e49761b72f88d25d618b1977ca6efc4165e98358",
+ "answers": {
+  "1": {
+   "question": "What is the maximum tenure allowed for a personal financing product?",
+   "covered": true,
+   "answer": "The tenure of a personal financing product must not exceed 10 years. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement applies to all new and additional personal financing applications received from the effective date of the policy document. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement applies to the restructuring or rescheduling of existing personal financing facilities which involve an increase in the amount of financing. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement does not apply to existing personal financing products which are restructured or rescheduled based on the specific circumstances of a financial consumer, such as a distressed borrower, provided that the restructuring or rescheduling does not involve an increase in the amount of financing. [BNM Personal Financing (2025), p. 8]",
+   "claims": [
+    {
+     "text": "The tenure of a personal financing product must not exceed 10 years.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 8,
+       "printed_page": 7,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "The maximum tenure requirement applies to all new and additional personal financing applications received from the effective date of the policy document.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 8,
+       "printed_page": 7,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "The maximum tenure requirement applies to the restructuring or rescheduling of existing personal financing facilities which involve an increase in the amount of financing.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 8,
+       "printed_page": 7,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "The maximum tenure requirement does not apply to existing personal financing products which are restructured or rescheduled based on the specific circumstances of a financial consumer, such as a distressed borrower, provided that the restructuring or rescheduling does not involve an increase in the amount of financing.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 8,
+       "printed_page": 7,
+       "section": "10 General requirements"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 8,
+     "page_end": 8,
+     "similarity": 0.8541,
+     "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer\u2019s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 8,
+     "page_end": 9,
+     "similarity": 0.7883,
+     "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer\u2019s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer\u2019s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named \u201cPersonal Loan under Refinancing (Secured against\nProperty)\u201d."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "3 Applicability",
+     "page_start": 3,
+     "page_end": 4,
+     "similarity": 0.7765,
+     "text": "[page 3]\n3 Applicability\n3.1 This Policy Document is applicable to -\n(a) a FSP as defined in paragraph 6.2;\n(b) with respect to paragraphs 9 and 10, a FSP as defined in paragraph 6.2\nthat offers a personal financing product as defined in paragraph 6.2(a);\nand\n[page 4]\n(c) with respect to paragraph 11, a FSP as defined in paragraph 6.2 that\noffers a personal financing product as defined in paragraph 6.2(b)1.\n3.2 This Policy Document is not applicable to any of the following financing\nproducts -\n(a) financing for the purchase of residential and non-residential property;\n(b) vehicle financing;\n(c) credit card and credit card-i, including an easy payment plan using the\nsame credit limit;\n(d) charge card and charge card-i;\n(e) overdraft and revolving credit facilities with no fixed repayment or payment\ntenure;\n(f) micro-financing product or financing to a sole proprietor for purposes of its\nbusiness;\n(g) financing for the purchase of securities2;\n(h) financing granted to employees of FSPs;\n(i) pawnbroking or Ar-Rahnu; and\n(j) financing for education purposes.\n3.3 A personal financing product for which the mode of repayment is facilitated\nthrough a salary deduction scheme is included within the scope of this Policy\nDocument."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 10,
+     "page_end": 11,
+     "similarity": 0.7676,
+     "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 9,
+     "page_end": 10,
+     "similarity": 0.7674,
+     "text": "[page 9]\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer\u2019s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named \u201cPersonal Loan under Refinancing (Secured against\nProperty)\u201d.\nS 10.8 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(b) as -\n(a) a sub-account of the financial consumer\u2019s original housing loan or\nfinancing facility in CCRIS; and\n(b) a facility named \u201cPersonal Loan through Top-up (Secured against\nProperty)\u201d.\nS 10.9 A FSP shall report all financing as described in paragraph 10.3(c) as a facility\nin CCRIS named \u201cPersonal Loan Secured against Unencumbered Property\u201d.\nG 10.10 For the avoidance of doubt, there are no changes in the capital treatment on\nthe financing offered under paragraph 10.3, where a FSP is expected to\ncontinue to apply real estate or residential mortgage risk-weights, where\nrelevant, on these secured exposures.\nProhibition of flat rate and/or Rule of 78 method\nS 10.11 A FSP is prohibited from offering personal financing where the interest/profit\ncharge is computed using flat rate and/or Rule of 78 method.\n[page 10]\nG 10.12 For the avoidance of doubt, with respect to paragraph 10.11, a FSP may offer\npersonal financing with any of the following features -\n(a) with a fixed rate or a floating rate; or\n(b) where the interest/profit is charged on the outstanding balance of\nprincipal remaining, after deducting from the original principal the total\npayments made by or on behalf of the financial consumer which are\nappropriated to the principal."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.7526,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    }
+   ],
+   "warnings": []
+  },
+  "2": {
+   "question": "Can a bank calculate personal financing interest with a flat rate or the Rule of 78, and from what date does the rule apply?",
+   "covered": true,
+   "answer": "A financial service provider is prohibited from offering personal financing where the interest or profit charge is computed using a flat rate and/or the Rule of 78 method. [BNM Personal Financing (2025), p. 9] The prohibition against offering personal financing where the interest or profit charge is computed using a flat rate and/or the Rule of 78 method comes into effect on 1 January 2027. [BNM Personal Financing (2025), p. 5]",
+   "claims": [
+    {
+     "text": "A financial service provider is prohibited from offering personal financing where the interest or profit charge is computed using a flat rate and/or the Rule of 78 method.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 9,
+       "printed_page": 8,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "The prohibition against offering personal financing where the interest or profit charge is computed using a flat rate and/or the Rule of 78 method comes into effect on 1 January 2027.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 5,
+       "printed_page": 4,
+       "section": "5 Effective date"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 9,
+     "page_end": 10,
+     "similarity": 0.7854,
+     "text": "[page 9]\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer\u2019s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named \u201cPersonal Loan under Refinancing (Secured against\nProperty)\u201d.\nS 10.8 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(b) as -\n(a) a sub-account of the financial consumer\u2019s original housing loan or\nfinancing facility in CCRIS; and\n(b) a facility named \u201cPersonal Loan through Top-up (Secured against\nProperty)\u201d.\nS 10.9 A FSP shall report all financing as described in paragraph 10.3(c) as a facility\nin CCRIS named \u201cPersonal Loan Secured against Unencumbered Property\u201d.\nG 10.10 For the avoidance of doubt, there are no changes in the capital treatment on\nthe financing offered under paragraph 10.3, where a FSP is expected to\ncontinue to apply real estate or residential mortgage risk-weights, where\nrelevant, on these secured exposures.\nProhibition of flat rate and/or Rule of 78 method\nS 10.11 A FSP is prohibited from offering personal financing where the interest/profit\ncharge is computed using flat rate and/or Rule of 78 method.\n[page 10]\nG 10.12 For the avoidance of doubt, with respect to paragraph 10.11, a FSP may offer\npersonal financing with any of the following features -\n(a) with a fixed rate or a floating rate; or\n(b) where the interest/profit is charged on the outstanding balance of\nprincipal remaining, after deducting from the original principal the total\npayments made by or on behalf of the financial consumer which are\nappropriated to the principal."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "6 Interpretation",
+     "page_start": 5,
+     "page_end": 6,
+     "similarity": 0.7836,
+     "text": "[page 5]\nmay vary at periodic intervals, or in accordance with any formula in the\nloan/financing agreement;\n[page 6]\n\u201cfinancial service provider\u201d or \u201cFSP\u201d means -\n(a) a licensed bank under the FSA;\n(b) a licensed Islamic bank under the IFSA; and\n(c) a prescribed institution under the DFIA;\n\u201cpersonal financing product\u201d means any of the following -\n(a) a financing product that is offered either directly by a FSP or jointly with\nanother entity, or through the FSP\u2019s intermediary, to individuals for\npersonal, domestic or household purposes; and\n(b) any buy now pay later arrangement, however designed or by whatever\nname called (BNPL)3\n, entered into between a financial consumer with a\nFSP, or in the case of a jointly provided product, with a FSP and the FSP's\npartner, for the purchase of goods or services where -\n(i) the FSP pays the seller for such purchase and credit is provided to\nthe financial consumer; and\n(ii) the payment due from the financial consumer to the FSP is deferred\nand may be made in a single payment or by instalments over an\nagreed period of time in accordance with the terms and conditions\nof the arrangement,\nbut does not include an arrangement comprising moneylending as defined in\nthe Moneylenders Act 1951 and credit sales transaction as defined in the\nConsumer Protection Act 1999;\n\u201crepayment\u201d in the context of an Islamic personal financing product, shall\ninclude payment by a financial consumer to a FSP under the terms of the\nIslamic personal financing product;\n\u201cRule of 78 method\u201d refers to an interest/profit calculation method by\nmultiplying the total interest/profit payable over the loan/financing tenure by a\nfraction, the numerator of which is the number of periods remaining on such\nfinancing at the time the calculation is made, and the denominator of which is\nthe sum of all the whole numbers from one to the number which is the total\nnumber of complete months in the period of the loan/financing agreement."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 10,
+     "page_end": 10,
+     "similarity": 0.7808,
+     "text": "[page 10]\n(a) with a fixed rate or a floating rate; or\n(b) where the interest/profit is charged on the outstanding balance of\nprincipal remaining, after deducting from the original principal the total\npayments made by or on behalf of the financial consumer which are\nappropriated to the principal.\nS 10.13 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on a personal financing product at the pre-contractual stage,\nin line with paragraph 1.1.1 of Schedule 1 of the Policy Document on Product\nTransparency and Disclosure, as follows -\n(a) the effective interest/profit rate and total repayment amount, including in\nadvertisements and in any promotional materials when interest/profit\nrate is included;\n(b) how interest/profit on the personal financing product will be calculated,\ni.e. whether it would be calculated on a daily or monthly rest basis; and\n(c) for floating rate loans/financing, the FSP shall disclose the\ncircumstance(s) under which the interest/profit rate may increase and\nthe effect of such increase.\nProhibitions on personal financing offerings\nS 10.14 A FSP is prohibited from offering any form of pre-approved personal financing\nproduct. Personal financing shall only be granted upon receiving a financial\nconsumer\u2019s verbal or written acceptance of the offer and the FSP is satisfied\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "6 Interpretation",
+     "page_start": 5,
+     "page_end": 6,
+     "similarity": 0.7618,
+     "text": "[page 5]\n6 Interpretation\n6.1 The terms and expressions used in this Policy Document shall have the same\nmeanings assigned to them in the FSA, IFSA and DFIA, as the case may be,\nunless otherwise defined in this Policy Document.\n6.2 For the purpose of this Policy Document -\n\u201cS\u201d denotes a standard, an obligation, a requirement, specification, direction,\ncondition and any interpretive, supplemental and transitional provisions that\nmust be complied with. Non-compliance may result in enforcement action;\n\u201cG\u201d denotes guidance which may consist of statements or information intended\nto promote common understanding and advice or recommendations that are\nencouraged to be adopted;\n\u201cboard\u201d means the board of directors of a FSP, including a committee of the\nboard where the responsibilities of the board set out in this Policy Document\nhave been delegated to such a committee;\n\u201cfixed rate\u201d refers to loans/financing with an interest/profit rate that will remain\nat a specified rate, which is determined on or prior to the disbursement of funds,\nfor the whole tenure of the loan/financing. The interest/profit is calculated based\non the reducing balance method;\n\u201cflat rate\u201d refers to loans/financing with an interest/profit rate that will remain\nat a specified rate for the whole tenure of the loan/financing. The interest/profit\nis calculated based on the amount of the original loan/financing disbursed at\nthe beginning of the loan/financing period;\n\u201cfloating rate\u201d refers to loans/financing with an interest/profit rate that is\nallowed to fluctuate with the rest of the market or along with an index. The rate\nmay vary at periodic intervals, or in accordance with any formula in the\nloan/financing agreement;\n[page 6]\n\u201cfinancial service provider\u201d or \u201cFSP\u201d means -\n(a) a licensed bank under the FSA;\n(b) a licensed Islamic bank under the IFSA; and\n(c) a prescribed institution under the DFIA;"
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 27,
+     "page_end": 27,
+     "similarity": 0.748,
+     "text": "[page 27]\n1. Loan/Financing Products18\n1.1 Pre-contractual stage\nS 1.1.1 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on the loan/financing product. The FSP must also provide the\nfollowing information-a. Whether the interest/profit rate is on a fixed rate, floating rate or a\ncombination of fixed and floating rate basis;\nb. The effective interest/profit rate19 and total repayment/payment amount,\nincluding in advertisements and in any promotional materials when\ninterest/profit rate is included;\nc. How interest/profit on the loan/financing product will be calculated, whether\non a daily or monthly rest basis; and\nd. For floating rate loans/financing, the FSP shall disclose the circumstances\nunder which the interest/profit rate may increase and the impact of a rate\nincrease.\nS 1.1.2 A FSP shall disclose the amount of loan/financing the FSP is able to grant\n(expressed as a percentage of the value of asset, where applicable) to financial\nconsumers.\nS 1.1.3 A FSP shall inform financial consumers of the tenure of a loan/financing\nproduct.\nS 1.1.4 A FSP shall inform financial consumers on whether a collateral is required for\na loan/financing product.\nS 1.1.5 A FSP shall disclose all applicable fees and charges for a loan/financing\nproduct. The FSP shall clearly disclose the fee for each item, when the fee is\npayable and the factors that affect the level of imposition of the fee, if any. The\nFSP must explain the basis for the imposition of such fees and charges upon\nenquiry by financial consumers.\nS 1.1.6 A FSP shall not pressure or coerce financial consumers to use its panel\nlawyers. The FSP shall ensure that the use of non-panel lawyers by financial\nconsumers will not affect the loan/financing approval."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.7238,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "4 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6733,
+     "text": "[page 5]\n4 Effective date\n4.1 This Policy Document comes into effect on 2 December 2024, except for the\nfollowing paragraphs which shall come into effect on the dates set out below-\n(a) Paragraph 11 which comes into effect on 1 January 2026;\n(b) Paragraph 12 which comes into effect on 1 July 2025;\n(c) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 July 2025 for new products;\n(d) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 January 2026 for existing products."
+    }
+   ],
+   "warnings": []
+  },
+  "3": {
+   "question": "Is a bank allowed to offer pre-approved personal loans to its customers?",
+   "covered": true,
+   "answer": "A financial service provider is prohibited from offering any form of pre-approved personal financing product. [BNM Personal Financing (2025), p. 10] Personal financing shall only be granted upon receiving a financial consumer's verbal or written acceptance of the offer and the financial service provider is satisfied based on affordability assessment that the consumer has the capacity to repay. [BNM Personal Financing (2025), p. 10] The prohibition on offering pre-approved personal financing does not extend to sending promotional materials or informing pre-selected financial consumers of new personal financing products. [BNM Personal Financing (2025), p. 10]",
+   "claims": [
+    {
+     "text": "A financial service provider is prohibited from offering any form of pre-approved personal financing product.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 10,
+       "printed_page": 9,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "Personal financing shall only be granted upon receiving a financial consumer's verbal or written acceptance of the offer and the financial service provider is satisfied based on affordability assessment that the consumer has the capacity to repay.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 10,
+       "printed_page": 9,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "The prohibition on offering pre-approved personal financing does not extend to sending promotional materials or informing pre-selected financial consumers of new personal financing products.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 10,
+       "printed_page": 9,
+       "section": "10 General requirements"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 10,
+     "page_end": 10,
+     "similarity": 0.7653,
+     "text": "[page 10]\n(a) with a fixed rate or a floating rate; or\n(b) where the interest/profit is charged on the outstanding balance of\nprincipal remaining, after deducting from the original principal the total\npayments made by or on behalf of the financial consumer which are\nappropriated to the principal.\nS 10.13 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on a personal financing product at the pre-contractual stage,\nin line with paragraph 1.1.1 of Schedule 1 of the Policy Document on Product\nTransparency and Disclosure, as follows -\n(a) the effective interest/profit rate and total repayment amount, including in\nadvertisements and in any promotional materials when interest/profit\nrate is included;\n(b) how interest/profit on the personal financing product will be calculated,\ni.e. whether it would be calculated on a daily or monthly rest basis; and\n(c) for floating rate loans/financing, the FSP shall disclose the\ncircumstance(s) under which the interest/profit rate may increase and\nthe effect of such increase.\nProhibitions on personal financing offerings\nS 10.14 A FSP is prohibited from offering any form of pre-approved personal financing\nproduct. Personal financing shall only be granted upon receiving a financial\nconsumer\u2019s verbal or written acceptance of the offer and the FSP is satisfied\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 10,
+     "page_end": 11,
+     "similarity": 0.723,
+     "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 27,
+     "page_end": 27,
+     "similarity": 0.7136,
+     "text": "[page 27]\n1. Loan/Financing Products18\n1.1 Pre-contractual stage\nS 1.1.1 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on the loan/financing product. The FSP must also provide the\nfollowing information-a. Whether the interest/profit rate is on a fixed rate, floating rate or a\ncombination of fixed and floating rate basis;\nb. The effective interest/profit rate19 and total repayment/payment amount,\nincluding in advertisements and in any promotional materials when\ninterest/profit rate is included;\nc. How interest/profit on the loan/financing product will be calculated, whether\non a daily or monthly rest basis; and\nd. For floating rate loans/financing, the FSP shall disclose the circumstances\nunder which the interest/profit rate may increase and the impact of a rate\nincrease.\nS 1.1.2 A FSP shall disclose the amount of loan/financing the FSP is able to grant\n(expressed as a percentage of the value of asset, where applicable) to financial\nconsumers.\nS 1.1.3 A FSP shall inform financial consumers of the tenure of a loan/financing\nproduct.\nS 1.1.4 A FSP shall inform financial consumers on whether a collateral is required for\na loan/financing product.\nS 1.1.5 A FSP shall disclose all applicable fees and charges for a loan/financing\nproduct. The FSP shall clearly disclose the fee for each item, when the fee is\npayable and the factors that affect the level of imposition of the fee, if any. The\nFSP must explain the basis for the imposition of such fees and charges upon\nenquiry by financial consumers.\nS 1.1.6 A FSP shall not pressure or coerce financial consumers to use its panel\nlawyers. The FSP shall ensure that the use of non-panel lawyers by financial\nconsumers will not affect the loan/financing approval."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "10 Timing of disclosure",
+     "page_start": 15,
+     "page_end": 15,
+     "similarity": 0.7124,
+     "text": "[page 15]\nS 10.3.6 A FSP is prohibited from using pre-ticked boxes in a financial product application\nform as this tantamount to financial consumers being co-opted into buying a\nfinancial product or any additional product without their explicit consent.\n10.4 Disclosure during the term of the contract\nS 10.4.1 Where applicable, a FSP shall adopt continuous disclosure during the term of a\nfinancial product contract through the following methods:\na) Notice of changes: Any change, including but not limited to the terms and\nconditions, features of the product and financial consumers\u2019 rights and\nobligations shall be communicated by a FSP to financial consumers via\nadequate notices before the changes are introduced. The mode of\nnotification may be in writing via mail or digital means or displayed at the\nFSP\u2019s business premises or website;\nb) Disclosure on statements: Statements, which include electronic\nstatements, issued at regular intervals for financial products are necessary\nto communicate important information to financial consumers during the\nterm of the contract. Periodic statements shall be given by a FSP as soon\nas practicable without any charge to financial consumers. However, for\nfinancial products for which physical statements are issued only upon\nrequest, the FSP shall ensure that financial consumers have timely access\nto the information through other channels without any cost; or\nc) Disclosure following a specific request: A FSP shall provide relevant and\naccurate information as and when requested by financial consumers during\nthe term of the contract. Where a fee may be levied on financial consumers,\nthe FSP shall inform them of the charges and the basis for such charges at\nthe time financial consumers request for the information."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "1 Introduction",
+     "page_start": 3,
+     "page_end": 3,
+     "similarity": 0.7039,
+     "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6586,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "4 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6188,
+     "text": "[page 5]\n4 Effective date\n4.1 This Policy Document comes into effect on 2 December 2024, except for the\nfollowing paragraphs which shall come into effect on the dates set out below-\n(a) Paragraph 11 which comes into effect on 1 January 2026;\n(b) Paragraph 12 which comes into effect on 1 July 2025;\n(c) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 July 2025 for new products;\n(d) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 January 2026 for existing products."
+    }
+   ],
+   "warnings": []
+  },
+  "4": {
+   "question": "Above what personal financing amount must the applicant complete a financial education module before applying?",
+   "covered": true,
+   "answer": "To assist financial consumers in making prudent and smart financial decisions, a FSP shall ensure that financial consumers attend and complete a financial education module by the FSP or Agensi Kaunseling dan Pengurusan Kredit prior to applying for any new personal financing product for which the financing amount exceeds RM100,000. [BNM Personal Financing (2025), p. 10][BNM Personal Financing (2025), p. 11] Paragraph 10.17 regarding the financial education module requirement comes into effect on 1 January 2027. [BNM Personal Financing (2025), p. 5]",
+   "claims": [
+    {
+     "text": "To assist financial consumers in making prudent and smart financial decisions, a FSP shall ensure that financial consumers attend and complete a financial education module by the FSP or Agensi Kaunseling dan Pengurusan Kredit prior to applying for any new personal financing product for which the financing amount exceeds RM100,000.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 10,
+       "printed_page": 9,
+       "section": "10 General requirements"
+      },
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 11,
+       "printed_page": 10,
+       "section": "10 General requirements"
+      }
+     ]
+    },
+    {
+     "text": "Paragraph 10.17 regarding the financial education module requirement comes into effect on 1 January 2027.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 5,
+       "printed_page": 4,
+       "section": "5 Effective date"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 10,
+     "page_end": 11,
+     "similarity": 0.7998,
+     "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.7222,
+     "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer\u2019s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer\u2019s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer\u2019s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer\u2019s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM\u2019s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "1 Introduction",
+     "page_start": 3,
+     "page_end": 3,
+     "similarity": 0.7203,
+     "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "3 Applicability",
+     "page_start": 3,
+     "page_end": 4,
+     "similarity": 0.7177,
+     "text": "[page 3]\n3 Applicability\n3.1 This Policy Document is applicable to -\n(a) a FSP as defined in paragraph 6.2;\n(b) with respect to paragraphs 9 and 10, a FSP as defined in paragraph 6.2\nthat offers a personal financing product as defined in paragraph 6.2(a);\nand\n[page 4]\n(c) with respect to paragraph 11, a FSP as defined in paragraph 6.2 that\noffers a personal financing product as defined in paragraph 6.2(b)1.\n3.2 This Policy Document is not applicable to any of the following financing\nproducts -\n(a) financing for the purchase of residential and non-residential property;\n(b) vehicle financing;\n(c) credit card and credit card-i, including an easy payment plan using the\nsame credit limit;\n(d) charge card and charge card-i;\n(e) overdraft and revolving credit facilities with no fixed repayment or payment\ntenure;\n(f) micro-financing product or financing to a sole proprietor for purposes of its\nbusiness;\n(g) financing for the purchase of securities2;\n(h) financing granted to employees of FSPs;\n(i) pawnbroking or Ar-Rahnu; and\n(j) financing for education purposes.\n3.3 A personal financing product for which the mode of repayment is facilitated\nthrough a salary deduction scheme is included within the scope of this Policy\nDocument."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 8,
+     "page_end": 8,
+     "similarity": 0.7161,
+     "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer\u2019s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6796,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    }
+   ],
+   "warnings": []
+  },
+  "5": {
+   "question": "When is an affordability assessment required for buy now pay later, and what must the provider check?",
+   "covered": true,
+   "answer": "For a financial consumer who has a cumulative BNPL credit limit of RM1,500 or above, a FSP is required to conduct an affordability assessment to ascertain the financial consumer's ability to fully repay the new BNPL facility by observing a prudent debt service ratio as specified in the Policy Document on Responsible Financing. [BNM Personal Financing (2025), p. 11] In carrying out the affordability assessment as required under paragraph 11.4, a FSP shall obtain and verify the financial consumer's income. [BNM Personal Financing (2025), p. 12] In carrying out the affordability assessment as required under paragraph 11.4, a FSP shall establish the financial consumer's overall indebtedness by obtaining information on the financial consumer's existing debt repayment obligations. [BNM Personal Financing (2025), p. 12]",
+   "claims": [
+    {
+     "text": "For a financial consumer who has a cumulative BNPL credit limit of RM1,500 or above, a FSP is required to conduct an affordability assessment to ascertain the financial consumer's ability to fully repay the new BNPL facility by observing a prudent debt service ratio as specified in the Policy Document on Responsible Financing.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 11,
+       "printed_page": 10,
+       "section": "11 Additional requirements on BNPL"
+      }
+     ]
+    },
+    {
+     "text": "In carrying out the affordability assessment as required under paragraph 11.4, a FSP shall obtain and verify the financial consumer's income.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 12,
+       "printed_page": 11,
+       "section": "11 Additional requirements on BNPL"
+      }
+     ]
+    },
+    {
+     "text": "In carrying out the affordability assessment as required under paragraph 11.4, a FSP shall establish the financial consumer's overall indebtedness by obtaining information on the financial consumer's existing debt repayment obligations.",
+     "sources": [
+      {
+       "document": "BNM Personal Financing (2025)",
+       "page": 12,
+       "printed_page": 11,
+       "section": "11 Additional requirements on BNPL"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.7583,
+     "text": "[page 11]\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information.\nG 11.7 Notwithstanding paragraph 11.4, a FSP may set a lower cumulative BNPL\ncredit limit for determining when an affordability assessment is required.\nS 11.8 In carrying out the affordability assessment as required under paragraph 11.4,\na FSP shall -\n(a) obtain and verify the financial consumer\u2019s income; and\n(b) establish the financial consumer\u2019s overall indebtedness by obtaining\ninformation on the financial consumer\u2019s existing debt repayment\nobligations.\nFees and charges\nS 11.9 In determining the late payment charge (LPC) and any other fees imposed on\nfinancial consumers, a FSP shall comply with the requirements within the\nfollowing documents7\n, as the case may be -\n(a) Guidelines on Imposition of Fees and Charges on Financial Products\nand Services issued on 10 May 2012;\n(b) Operational Procedures for Submission of Application for the Imposition\nof Fees and Charges on Financial Products and Services issued on 23\nJanuary 2017; and\n(c) Guidelines on Late Payment Charges for Islamic Financial Institutions\nissued on 31 January 2013.\nS 11.10 In accordance with paragraph 5.1 of the Guidelines on Imposition of Fees and\nCharges on Financial Products and Services, a FSP shall obtain BNM\u2019s\napproval prior to introducing any fees and charges on BNPL or increasing the\ncurrent fees and charges on BNPL, including the LPC.\nS 11.11 A FSP shall ensure the LPC is imposed at an amount that only covers the\nactual costs8\nincurred for recovering overdue instalments from financial\nconsumers. In addition, a FSP must not set a minimum LPC."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.7307,
+     "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer\u2019s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer\u2019s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer\u2019s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer\u2019s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM\u2019s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 15,
+     "page_end": 15,
+     "similarity": 0.6943,
+     "text": "[page 15]\nrequirements under paragraph 11.20, including the components of actual cost\nas compensation (ta`widh) for the LPC, prior to providing any written\nendorsement.\nMerchant requirement\nS 11.22 A FSP shall ensure that merchants do not set BNPL as the default payment\noption for financial consumers.\nG 11.23 In complying with the requirement under paragraph 11.22, a FSP may\nconsider stipulating the restriction in its Service Legal Agreement (SLA) with\nthe merchants to ensure that they fulfil their obligations in accordance with the\nSLA. In addition, the FSP may leverage on its existing complaints handling\nmechanism should there be any complaint on a breach of the requirement\nunder paragraph 11.22, from financial consumers.\nReporting requirement\nS 11.24 A FSP shall report both conventional and Islamic BNPL in CCRIS as a facility\nnamed \u201cBuy Now Pay Later\u201d."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "4 Legal provisions",
+     "page_start": 4,
+     "page_end": 4,
+     "similarity": 0.6904,
+     "text": "[page 4]\n4 Legal provisions\n4.1 The requirements in this Policy Document are specified pursuant to -\n(a) sections 47(1), 123(1) and 143(2) of the Financial Services Act 2013\n(FSA);\n(b) sections 29(1), 29(2), 57(1), 135(1) and 155(2) of the Islamic Financial\nServices Act 2013 (IFSA); and\n(c) sections 41(1), 42C(1) and 116(1) of the Development Financial\nInstitutions Act 2002 (DFIA).\n4.2 The guidance in this Policy Document is specified pursuant to section 266 of\nthe FSA, section 277 of the IFSA and section 126 of the DFIA.\n1\nLicensed banks and licensed Islamic banks can only offer buy now pay later (BNPL) facilities as part of their\nbanking business and Islamic banking business. For prescribed development financial institutions, it is subject\nto their mandated roles.\n2\nThis includes units of funds managed by Amanah Saham Nasional Berhad and other unit trusts."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 13,
+     "page_end": 14,
+     "similarity": 0.6885,
+     "text": "[page 13]\n(d) the FSP shall not consider LPC as an additional source of income for a\nBNPL facility.\nS 11.14 The basis for deriving the LPC shall be properly documented and supported\nwith information relevant to the decision of a FSP. Such information shall be\nmade available upon request by BNM.\nS 11.15 At the point of offering BNPL to financial consumers, a FSP shall clearly inform\nfinancial consumers about the imposition of LPC if they fail to make payment\nby the due date. The FSP shall also provide a simple illustration on when the\nLPC will be imposed and the amount of the LPC.\nS 11.16 A FSP shall send a reminder to financial consumers at least three calendar\ndays before the payment due date. In the reminder, the FSP shall clearly state\nthe amount due and that a LPC will be imposed if the payment is missed,\nincluding a simple illustration on when the LPC will be imposed as well as the\namount of the LPC.\nG 11.17 The reminder specified in paragraph 11.16 may be made to financial\nconsumers through the most effective communication channels such as short\nmessage service (SMS) or in-app notification.\nS 11.18 Subject to paragraph 11.19, in the event a financial consumer has missed\nthree consecutive payments for a purchase, a FSP shall suspend the\nconsumer\u2019s BNPL account from being further utilised for new transactions\nuntil the missed payments have been fully settled. In relation to paragraph\n11.16, the reminder notification sent by the FSP must clearly state that the\n[page 14]\nBNPL account will be suspended after a specified number of missed\npayments.\nG 11.19 A FSP may suspend a financial consumer\u2019s BNPL account from being further\nutilised even if the financial consumer has missed less than three payments\nfor a purchase, subject to the terms and conditions of the BNPL agreement.\nShariah requirements on Islamic BNPL"
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6372,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    }
+   ],
+   "warnings": []
+  },
+  "6": {
+   "question": "How many days before a revised instalment takes effect must a borrower be told about a change in the interest rate of a loan?",
+   "covered": true,
+   "answer": "A FSP must inform financial consumers of any change in the interest/profit rate of a loan/financing product at least seven (7) calendar days prior to the date the revised instalment amount comes into effect. [BNM Product Transparency and Disclosure (2024), p. 29]",
+   "claims": [
+    {
+     "text": "A FSP must inform financial consumers of any change in the interest/profit rate of a loan/financing product at least seven (7) calendar days prior to the date the revised instalment amount comes into effect.",
+     "sources": [
+      {
+       "document": "BNM Product Transparency and Disclosure (2024)",
+       "page": 29,
+       "printed_page": 28,
+       "section": "1 Loan/Financing Products"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 29,
+     "page_end": 30,
+     "similarity": 0.7864,
+     "text": "[page 29]\nunderstanding of the default mechanism.\nS 1.2.11 A FSP shall inform financial consumers of the importance of notifying the FSP\nof any change in the consumers\u2019 contact details and the notification method.\n1.3 During the term of the contract\nS 1.3.1 A FSP shall provide a loan/financing statement to financial consumers at least\nonce a year. The statement shall indicate the outstanding balance at the\nbeginning and end of the period covered by the statement, the amount credited\nand charged and the dates when those amounts were posted to the account.\nS 1.3.2 A FSP shall inform financial consumers of any change in the interest/profit rate\nof a loan/financing product at least seven (7) calendar days prior to the date\nthe revised instalment amount comes into effect. The FSP shall provide the\nconsumers with particulars of the revised instalment or rental payable. The FSP\nshall ensure that the mode of notification allows the information to reach the\n[page 30]\nconsumers in a timely manner for the consumers to make repayment/payment\non time.\nS 1.3.3 A FSP shall inform financial consumers at least twenty-one (21) calendar days\nprior to the effective date of implementation of any revised terms and conditions\nof a loan/financing product, including changes in fees and charges. Notification\nto the consumers shall be done in writing or electronically.\nS 1.3.4 If a FSP has the right to set-off any credit balance in financial consumers\u2019\naccounts against any outstanding balance in a loan/financing account, the\nconsumers shall be informed at least seven (7) calendar days in advance on\nthe FSP\u2019s intention to set-off a credit balance in the consumers\u2019 accounts\nagainst a debit balance in the loan/financing account. The FSP shall only\nearmark the available funds in the consumers\u2019 accounts against the\noutstanding balance in the loan/financing account upon the issuance of the\nnotice to the consumers."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 28,
+     "page_end": 29,
+     "similarity": 0.73,
+     "text": "[page 28]\nFSP shall also disclose the timing when interest/profit charges will be debited\ninto the loan/financing account.\nS 1.2.2 For Islamic financing products, a FSP shall also disclose the financing amount\nthat includes the selling price or total rental, whichever is applicable.\nS 1.2.3 A FSP shall provide financial consumers with a repayment/payment schedule\ncontaining the date of the first instalment, the number of instalments to be paid,\nthe frequency of payment and the amount to be paid for each instalment. For a\nfloating rate loan/financing, the FSP shall inform the consumers that the\nrepayment/payment schedule is based on the interest/profit rate that was in\neffect at the time the loan/financing agreement is signed. The FSP must\nhighlight that the actual payments will be higher than the amount shown in the\nschedule if the interest/profit rate increases during the loan/financing tenure.\nS 1.2.4 A FSP shall disclose to financial consumers when late payment/compensation\ncharges20 will be imposed on them and the rate of late payment/compensation\ncharges to be imposed. The FSP must also disclose the manner in which the\nlate payment/compensation charges will be computed.\n20 The FSP must observe any relevant requirements in the Guidelines on Ibra\u2019(Rebate) for Sale-Based Financing\nand Guidelines on Late Payment Charges for Islamic Banking Institutions.\n[page 29]\nS 1.2.5 A FSP shall clearly inform financial consumers of any applicable lock-in period\nfor a loan/financing product. The FSP shall also disclose any early settlement\ncharges payable by the consumers if a loan/financing is terminated before the\nend of the lock-in period, the method for calculation of such charges and when\nthey are due. If a rebate for early settlement is applicable, the FSP must inform\nthe consumers of the rebate entitlement and the method for calculating such\nrebate. The FSP must also inform the consumers of any rebate for\nMRTA/MRTT, if applicable."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 27,
+     "page_end": 27,
+     "similarity": 0.7288,
+     "text": "[page 27]\n1. Loan/Financing Products18\n1.1 Pre-contractual stage\nS 1.1.1 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on the loan/financing product. The FSP must also provide the\nfollowing information-a. Whether the interest/profit rate is on a fixed rate, floating rate or a\ncombination of fixed and floating rate basis;\nb. The effective interest/profit rate19 and total repayment/payment amount,\nincluding in advertisements and in any promotional materials when\ninterest/profit rate is included;\nc. How interest/profit on the loan/financing product will be calculated, whether\non a daily or monthly rest basis; and\nd. For floating rate loans/financing, the FSP shall disclose the circumstances\nunder which the interest/profit rate may increase and the impact of a rate\nincrease.\nS 1.1.2 A FSP shall disclose the amount of loan/financing the FSP is able to grant\n(expressed as a percentage of the value of asset, where applicable) to financial\nconsumers.\nS 1.1.3 A FSP shall inform financial consumers of the tenure of a loan/financing\nproduct.\nS 1.1.4 A FSP shall inform financial consumers on whether a collateral is required for\na loan/financing product.\nS 1.1.5 A FSP shall disclose all applicable fees and charges for a loan/financing\nproduct. The FSP shall clearly disclose the fee for each item, when the fee is\npayable and the factors that affect the level of imposition of the fee, if any. The\nFSP must explain the basis for the imposition of such fees and charges upon\nenquiry by financial consumers.\nS 1.1.6 A FSP shall not pressure or coerce financial consumers to use its panel\nlawyers. The FSP shall ensure that the use of non-panel lawyers by financial\nconsumers will not affect the loan/financing approval."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "3 Deposit Products (including Islamic Deposits)",
+     "page_start": 33,
+     "page_end": 34,
+     "similarity": 0.725,
+     "text": "[page 33]\ndeposit account is designated as dormant/inactive.\n[page 34]\nS 3.2.8 A FSP shall inform financial consumers of the importance of notifying the FSP of\nany change in the financial consumers\u2019 contact details and the notification method.\n3.3 During the term of the contract\nS 3.3.1 For a deposit account without a passbook, a FSP shall provide an account\nstatement to financial consumers at least on a quarterly basis in a calendar year.\nIf financial consumers request for additional statements, the FSP must inform\nthem of any applicable charges upon the request for such statements. For a\ndeposit account for which statements are made available via a digital channel, the\nFSP shall clearly disclose the applicable fee in the event financial consumers\nrequest for a physical copy of the account statement.\nS 3.3.2 A FSP shall notify financial consumers of any revision to the deposit rate. Notice\non the revision shall be prominently displayed at the FSP\u2019s business premises and\nwebsite.\nS 3.3.3 Should there be any change in the terms and conditions, including fees and\ncharges applicable to the deposit account, a FSP shall notify financial consumers\nat least twenty-one (21) calendar days prior to the effective date of implementation\nof the revised terms and conditions. Notification to financial consumers shall be\ndone in writing or electronically."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 29,
+     "page_end": 29,
+     "similarity": 0.718,
+     "text": "[page 29]\nthey are due. If a rebate for early settlement is applicable, the FSP must inform\nthe consumers of the rebate entitlement and the method for calculating such\nrebate. The FSP must also inform the consumers of any rebate for\nMRTA/MRTT, if applicable.\nS 1.2.6 A FSP shall inform financial consumers on whether pre-payment or\noverpayment of the monthly instalment is allowed and the impact on the\ncalculation of interest/profit charges. The FSP shall alert the consumers of the\namount of any pre-payment or overpayment penalty/charge that may be\nimposed. The FSP must also inform the consumers of the process for making\nsuch payments.\nS 1.2.7 A FSP shall inform financial consumers of the FSP\u2019s right to set-off any credit\nbalance in the financial consumers\u2019 accounts against any debit balance in other\naccounts maintained with the FSP. The FSP shall disclose the circumstances\nin which the FSP will exercise its right to set off the consumers\u2019 accounts.\nS 1.2.8 A FSP shall inform financial consumers of the FSP\u2019s right to outsource debt\ncollection to a third-party debt collection agency and to sell impaired\nloan/financing to a third party.\nS 1.2.9 A FSP shall highlight to financial consumers the implications on the\nloan/financing facility in the event of the death of the borrower or joint borrower\nduring the loan/financing tenure.\nS 1.2.10 A FSP shall inform financial consumers of the possible actions that may be\ntaken by the FSP in the event of default by the consumers. For Islamic financing\nproducts, the FSP shall also explain the default mechanism based on the\ndifferent Shariah concepts applicable to the financing product. Relevant\nillustrations must be provided by the FSP to ease the consumers\u2019\nunderstanding of the default mechanism.\nS 1.2.11 A FSP shall inform financial consumers of the importance of notifying the FSP\nof any change in the consumers\u2019 contact details and the notification method.\n1.3 During the term of the contract"
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "4 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6382,
+     "text": "[page 5]\n4 Effective date\n4.1 This Policy Document comes into effect on 2 December 2024, except for the\nfollowing paragraphs which shall come into effect on the dates set out below-\n(a) Paragraph 11 which comes into effect on 1 January 2026;\n(b) Paragraph 12 which comes into effect on 1 July 2025;\n(c) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 July 2025 for new products;\n(d) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 January 2026 for existing products."
+    }
+   ],
+   "warnings": []
+  },
+  "7": {
+   "question": "What does BNM require when a lender uses artificial intelligence or machine learning in credit assessments?",
+   "covered": true,
+   "answer": "A financial service provider shall exercise due care when adopting artificial intelligence and machine learning in credit assessments or risk underwriting. [BNM Fair Treatment of Financial Consumers (2024), p. 42] Due care must be exercised to avoid unfair discrimination, excessive pricing or exclusion of vulnerable consumers from accessing essential financial services and products. [BNM Fair Treatment of Financial Consumers (2024), p. 42]",
+   "claims": [
+    {
+     "text": "A financial service provider shall exercise due care when adopting artificial intelligence and machine learning in credit assessments or risk underwriting.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 42,
+       "printed_page": 41,
+       "section": "16 Vulnerable consumers"
+      }
+     ]
+    },
+    {
+     "text": "Due care must be exercised to avoid unfair discrimination, excessive pricing or exclusion of vulnerable consumers from accessing essential financial services and products.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 42,
+       "printed_page": 41,
+       "section": "16 Vulnerable consumers"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "16 Vulnerable consumers",
+     "page_start": 42,
+     "page_end": 42,
+     "similarity": 0.7461,
+     "text": "[page 42]\nG 16.11 A FSP is expected to understand and identify common behavioural biases\nassociated with vulnerable consumers and establish appropriate measures to\nprevent these biases from being exploited when developing, marketing or\noffering financial services and products to vulnerable consumers.\nS 16.12 A FSP shall exercise due care when adopting artificial intelligence and machine\nlearning in credit assessments or risk underwriting, as the case may be, to avoid\nunfair discrimination, excessive pricing or exclusion of vulnerable consumers\nfrom accessing essential financial services and products.\nG 16.13 Vulnerable consumers are more likely to have different service needs. Having\nin place adequate systems and processes that support staff, representatives\nand agents in delivering responsive customer services to meet the needs of\nvulnerable consumers will enable vulnerable consumers to better cope with\nchallenging life events. For example, if a vulnerable consumer who has a visual\nimpairment informs that it may be difficult for him/her to receive important\nnotifications through SMS, the FSP should focus on how the vulnerable\nconsumer\u2019s communication needs can be met using other channels. By\nresolving vulnerable consumers\u2019 issues with flexible and timely solutions, FSPs\ncan deliver better outcomes for these vulnerable consumers.\nGood practice\nThe FSP facilitates a vulnerable consumer who is not able to be physically\npresent at the FSP\u2019s branch due to a medical condition, such as being\nbedridden, by making home visits and offering alternatives for the vulnerable\nconsumer to undertake certain procedures."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.725,
+     "text": "[page 11]\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information.\nG 11.7 Notwithstanding paragraph 11.4, a FSP may set a lower cumulative BNPL\ncredit limit for determining when an affordability assessment is required.\nS 11.8 In carrying out the affordability assessment as required under paragraph 11.4,\na FSP shall -\n(a) obtain and verify the financial consumer\u2019s income; and\n(b) establish the financial consumer\u2019s overall indebtedness by obtaining\ninformation on the financial consumer\u2019s existing debt repayment\nobligations.\nFees and charges\nS 11.9 In determining the late payment charge (LPC) and any other fees imposed on\nfinancial consumers, a FSP shall comply with the requirements within the\nfollowing documents7\n, as the case may be -\n(a) Guidelines on Imposition of Fees and Charges on Financial Products\nand Services issued on 10 May 2012;\n(b) Operational Procedures for Submission of Application for the Imposition\nof Fees and Charges on Financial Products and Services issued on 23\nJanuary 2017; and\n(c) Guidelines on Late Payment Charges for Islamic Financial Institutions\nissued on 31 January 2013.\nS 11.10 In accordance with paragraph 5.1 of the Guidelines on Imposition of Fees and\nCharges on Financial Products and Services, a FSP shall obtain BNM\u2019s\napproval prior to introducing any fees and charges on BNPL or increasing the\ncurrent fees and charges on BNPL, including the LPC.\nS 11.11 A FSP shall ensure the LPC is imposed at an amount that only covers the\nactual costs8\nincurred for recovering overdue instalments from financial\nconsumers. In addition, a FSP must not set a minimum LPC."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 27,
+     "page_end": 27,
+     "similarity": 0.7238,
+     "text": "[page 27]\n1. Loan/Financing Products18\n1.1 Pre-contractual stage\nS 1.1.1 A FSP shall inform financial consumers of the expected interest/profit rate that\nwill be imposed on the loan/financing product. The FSP must also provide the\nfollowing information-a. Whether the interest/profit rate is on a fixed rate, floating rate or a\ncombination of fixed and floating rate basis;\nb. The effective interest/profit rate19 and total repayment/payment amount,\nincluding in advertisements and in any promotional materials when\ninterest/profit rate is included;\nc. How interest/profit on the loan/financing product will be calculated, whether\non a daily or monthly rest basis; and\nd. For floating rate loans/financing, the FSP shall disclose the circumstances\nunder which the interest/profit rate may increase and the impact of a rate\nincrease.\nS 1.1.2 A FSP shall disclose the amount of loan/financing the FSP is able to grant\n(expressed as a percentage of the value of asset, where applicable) to financial\nconsumers.\nS 1.1.3 A FSP shall inform financial consumers of the tenure of a loan/financing\nproduct.\nS 1.1.4 A FSP shall inform financial consumers on whether a collateral is required for\na loan/financing product.\nS 1.1.5 A FSP shall disclose all applicable fees and charges for a loan/financing\nproduct. The FSP shall clearly disclose the fee for each item, when the fee is\npayable and the factors that affect the level of imposition of the fee, if any. The\nFSP must explain the basis for the imposition of such fees and charges upon\nenquiry by financial consumers.\nS 1.1.6 A FSP shall not pressure or coerce financial consumers to use its panel\nlawyers. The FSP shall ensure that the use of non-panel lawyers by financial\nconsumers will not affect the loan/financing approval."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "10 Corporate culture",
+     "page_start": 11,
+     "page_end": 11,
+     "similarity": 0.7208,
+     "text": "[page 11]\n2. The Board sets underwriting standards for financing products which focuses\nonly on the management of the FSP\u2019s credit risk, without due consideration\nof responsible financing. For example, the Board approves the adoption of\nlax affordability criteria for assessment of new retail financing applications \u2013\nsuch as imprudent Debt Service Ratio thresholds and/or low Net Disposable\nIncome thresholds - which serve as poor safeguards to prevent vulnerable\nconsumers from over-indebtedness in the event of any future hikes in\ninterest/profit rates or increases in cost of living."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 15,
+     "page_end": 15,
+     "similarity": 0.7179,
+     "text": "[page 15]\nrequirements under paragraph 11.20, including the components of actual cost\nas compensation (ta`widh) for the LPC, prior to providing any written\nendorsement.\nMerchant requirement\nS 11.22 A FSP shall ensure that merchants do not set BNPL as the default payment\noption for financial consumers.\nG 11.23 In complying with the requirement under paragraph 11.22, a FSP may\nconsider stipulating the restriction in its Service Legal Agreement (SLA) with\nthe merchants to ensure that they fulfil their obligations in accordance with the\nSLA. In addition, the FSP may leverage on its existing complaints handling\nmechanism should there be any complaint on a breach of the requirement\nunder paragraph 11.22, from financial consumers.\nReporting requirement\nS 11.24 A FSP shall report both conventional and Islamic BNPL in CCRIS as a facility\nnamed \u201cBuy Now Pay Later\u201d."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6861,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "4 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6694,
+     "text": "[page 5]\n4 Effective date\n4.1 This Policy Document comes into effect on 2 December 2024, except for the\nfollowing paragraphs which shall come into effect on the dates set out below-\n(a) Paragraph 11 which comes into effect on 1 January 2026;\n(b) Paragraph 12 which comes into effect on 1 July 2025;\n(c) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 July 2025 for new products;\n(d) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 January 2026 for existing products."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "4 Effective date",
+     "page_start": 4,
+     "page_end": 4,
+     "similarity": 0.648,
+     "text": "[page 4]\n4 Effective date\n4.1 This Policy Document comes into effect on 27 March 2024, except for the\nfollowing paragraphs, which will come into effect on 1 April 2025-\n(a) paragraph 8.1(g);\n(b) paragraph 10.3(f);\n(c) paragraph 10.3(g);\n(d) paragraph 10.4; and\n(e) paragraphs 16.1 to 16.28."
+    }
+   ],
+   "warnings": []
+  },
+  "8": {
+   "question": "Who counts as a vulnerable consumer?",
+   "covered": true,
+   "answer": "A vulnerable consumer refers to a financial consumer who may face challenges in accessing financial services or may require assistance to engage in financial services, for example, a person with disabilities or a senior citizen. [BNM Fair Treatment of Financial Consumers (2024), p. 6] A vulnerable consumer refers to a financial consumer who has a low ability to withstand financial shocks, for example, a person who is overly-indebted or has no savings. [BNM Fair Treatment of Financial Consumers (2024), p. 6] A vulnerable consumer refers to a financial consumer who is experiencing or has experienced adverse life events resulting in temporary or long-term financial hardship, for example, natural disasters, temporary loss of income, unemployment, or the death/total permanent disability of the main breadwinner. [BNM Fair Treatment of Financial Consumers (2024), p. 6] A vulnerable consumer refers to a financial consumer who has an inadequate level of financial literacy or experience in using financial services or products, or poor language skills, for example, a person who only speaks a language other than Bahasa Malaysia or English, is illiterate, or is not digitally savvy. [BNM Fair Treatment of Financial Consumers (2024), p. 6] For the scope of a vulnerable consumer and applying relevant principles, financial consumer refers to a natural person, and for a micro or small business, it refers to the individual(s) running the business. [BNM Fair Treatment of Financial Consumers (2024), p. 6] A senior citizen refers to an individual aged 60 years and above, as defined by the Government of Malaysia in the MyGovernment Portal under the classification of vulnerable groups. [BNM Fair Treatment of Financial Consumers (2024), p. 6]",
+   "claims": [
+    {
+     "text": "A vulnerable consumer refers to a financial consumer who may face challenges in accessing financial services or may require assistance to engage in financial services, for example, a person with disabilities or a senior citizen.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    },
+    {
+     "text": "A vulnerable consumer refers to a financial consumer who has a low ability to withstand financial shocks, for example, a person who is overly-indebted or has no savings.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    },
+    {
+     "text": "A vulnerable consumer refers to a financial consumer who is experiencing or has experienced adverse life events resulting in temporary or long-term financial hardship, for example, natural disasters, temporary loss of income, unemployment, or the death/total permanent disability of the main breadwinner.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    },
+    {
+     "text": "A vulnerable consumer refers to a financial consumer who has an inadequate level of financial literacy or experience in using financial services or products, or poor language skills, for example, a person who only speaks a language other than Bahasa Malaysia or English, is illiterate, or is not digitally savvy.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    },
+    {
+     "text": "For the scope of a vulnerable consumer and applying relevant principles, financial consumer refers to a natural person, and for a micro or small business, it refers to the individual(s) running the business.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    },
+    {
+     "text": "A senior citizen refers to an individual aged 60 years and above, as defined by the Government of Malaysia in the MyGovernment Portal under the classification of vulnerable groups.",
+     "sources": [
+      {
+       "document": "BNM Fair Treatment of Financial Consumers (2024)",
+       "page": 6,
+       "printed_page": 5,
+       "section": "5 Interpretation"
+      }
+     ]
+    }
+   ],
+   "retrieved": [
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "5 Interpretation",
+     "page_start": 6,
+     "page_end": 6,
+     "similarity": 0.7586,
+     "text": "[page 6]\nthe FSP;\n\u201cstaff\u201d refers to persons employed by a FSP, including temporary or contract\nstaff whose conduct would have an impact on financial consumer outcomes,\nregardless of whether that person has direct contact with financial consumers\nof the FSP;\n\u201cvulnerable consumer\u201d refers to a financial consumer4 who-\n(a) may face challenges in accessing financial services or may require\nassistance to engage in financial services, for example, a person with\ndisabilities or a senior citizen5;\n(b) has a low ability to withstand financial shocks, for example, a person who\nis overly-indebted or has no savings;\n(c) is experiencing or has experienced adverse life events resulting in\ntemporary or long-term financial hardship, for example, natural disasters,\ntemporary loss of income, unemployment, or the death/total permanent\ndisability of the main breadwinner; or\n(d) has an inadequate level of financial literacy or experience in using financial\nservices or products, or poor language skills, for example, a person who\nonly speaks a language other than Bahasa Malaysia or English, is illiterate,\nor is not digitally savvy.\n2\nIn circumstances where the disability is not apparent, a FSP may consider the following non-exhaustive\nprocedures to verify that a financial consumer falls within this category of persons. However, such procedures\nshould not be compelled on or used against a financial consumer in any way-\n(a) voluntary submission of a medical letter/report or a verified copy certifying the person\u2019s disability issued by a\ndoctor/specialist registered under the Malaysian Medical Council;\n(b) voluntary disclosure of an OKU card issued by Jabatan Kebajikan Malaysia; or\n(c) voluntary disclosure of disability to the FSP (by filling up a form/document prepared by the FSP for purposes\nof such voluntary disclosure).\n3"
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "5 Interpretation",
+     "page_start": 6,
+     "page_end": 6,
+     "similarity": 0.7525,
+     "text": "[page 6]\ndoctor/specialist registered under the Malaysian Medical Council;\n(b) voluntary disclosure of an OKU card issued by Jabatan Kebajikan Malaysia; or\n(c) voluntary disclosure of disability to the FSP (by filling up a form/document prepared by the FSP for purposes\nof such voluntary disclosure).\n3\n\u201cRelated parties\u201d refer to any persons accustomed to representing, or take instructions from, the FSPs\u2019\nintermediary in relation to a FSP\u2019s financial service or product, unless otherwise stated in relevant and applicable\nregulatory documents issued by the Bank.\n4 For purposes of the scope of vulnerable consumer and applying the relevant principles applicable to a vulnerable\nconsumer, \u201cfinancial consumer\u201d refers to a natural person, whereby for a micro or small business, \u201cfinancial\nconsumer\u201d refers to the individual(s) running the business.\n5\n\u201cSenior citizen\u201d refers to an individual aged 60 years and above, as defined by the Government of Malaysia in the\nMyGovernment Portal under the classification of vulnerable groups."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "16 Vulnerable consumers",
+     "page_start": 41,
+     "page_end": 42,
+     "similarity": 0.7458,
+     "text": "[page 41]\npractices that exploit vulnerable consumers, such as providing misleading\ninformation on risks and returns, which could lead to vulnerable consumers\nbuying unsuitable or complex products which are not in line with their needs or\nfinancial circumstances.\nG 16.10 Examples of predatory practices referred to in paragraph 16.9 may include:\n(a) enticing financial consumers who are already highly indebted, i.e. have a\nhigh debt service ratio and low savings, to take on new loans, particularly\nunsecured loans;\n(b) promoting credit cards to university students;\n(c) promoting highly complex investment-linked insurance or takaful products\nto financial consumers with no investment experience; and\n(d) misleading retirees to take higher risk investment-linked insurance or\ntakaful or unit trust products on the basis that such financial products will\nearn them a higher interest or profit, without explaining the downside risks.\nPoor practices\n1. The FSP targets vulnerable consumers with low financial capability when\noffering complex and high-risk financial products without taking due care\nto properly explain the downside risks, putting the vulnerable consumers\nat risk of making significant financial losses.\n2. The FSP\u2019s staff, representative or agent takes advantage of vulnerable\nconsumers\u2019 weaknesses by selling other financial services or products\nwhich may not be appropriate to the vulnerable consumers\u2019 needs or\ncircumstances.\n[page 42]\nG 16.11 A FSP is expected to understand and identify common behavioural biases\nassociated with vulnerable consumers and establish appropriate measures to\nprevent these biases from being exploited when developing, marketing or\noffering financial services and products to vulnerable consumers."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "16 Vulnerable consumers",
+     "page_start": 40,
+     "page_end": 40,
+     "similarity": 0.7435,
+     "text": "[page 40]\neasy for such vulnerable consumers to opt-in for the digital financial\nservice or product through their preferred channel of communication.\nPoor practice\n1. The FSP discriminates against vulnerable consumers by imposing\nconditions which result in additional inconvenience for vulnerable\nconsumers to access the same financial service or product offered to other\nfinancial consumers. For example, the FSP requires vulnerable\nconsumers to bring along a third party, such as a sighted person in the\ncase of a visually impaired individual, to act as a witness, co-applicant or\nauthoriser for the opening of a new current or savings account."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "1 Introduction",
+     "page_start": 3,
+     "page_end": 3,
+     "similarity": 0.7375,
+     "text": "[page 3]\nemployment status, life events or other factors which can increase susceptibility\nto financial distress. Poor treatment of financial consumers not only gives rise\nto conduct and reputational risks for a FSP but may also result in significant\ncosts due to remediation, compensation and penalties.\n1.4 Financial consumers who are or become vulnerable in particular stages of their\nlifecycle are more likely to have additional or distinct needs which, if not\nreasonably met by FSPs, could result in unfair treatment, undue financial\nhardship or exclusion from essential financial services. These vulnerable\nconsumers may be significantly less able to make informed decisions in their\nbest interests when dealing with FSPs and are more likely to experience harm\nwhen dealing with FSPs or their intermediaries, compared to the average\nfinancial consumer.\n1.5 A FSP that makes the effort to understand and effectively respond to the needs\nof vulnerable consumers can benefit from increased levels of customer\nsatisfaction that leads to improved customer loyalty. Conversely, a FSP that\nconsistently fails to consider the needs of vulnerable consumers may lose\ncompetitiveness over time as financial consumers opt to deal with FSPs which\nare observed to be more ethical and socially responsible in the treatment of their\ncustomers.\n1 Conduct risk refers to risk arising from a FSP\u2019s business conduct and practices that could result in poor financial\nconsumer outcomes and have a negative reputational and/or financial impact on the FSP."
+    },
+    {
+     "document": "BNM Fair Treatment of Financial Consumers (2024)",
+     "section": "4 Effective date",
+     "page_start": 4,
+     "page_end": 4,
+     "similarity": 0.6136,
+     "text": "[page 4]\n4 Effective date\n4.1 This Policy Document comes into effect on 27 March 2024, except for the\nfollowing paragraphs, which will come into effect on 1 April 2025-\n(a) paragraph 8.1(g);\n(b) paragraph 10.3(f);\n(c) paragraph 10.3(g);\n(d) paragraph 10.4; and\n(e) paragraphs 16.1 to 16.28."
+    }
+   ],
+   "warnings": []
+  },
+  "9": {
+   "question": "What is the maximum debt service ratio, in percent, that BNM allows for a personal loan applicant?",
+   "covered": false,
+   "answer": "The policy documents in the knowledge base do not cover this question.",
+   "claims": [],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 8,
+     "page_end": 8,
+     "similarity": 0.7931,
+     "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer\u2019s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "3 Applicability",
+     "page_start": 3,
+     "page_end": 4,
+     "similarity": 0.7594,
+     "text": "[page 3]\n3 Applicability\n3.1 This Policy Document is applicable to -\n(a) a FSP as defined in paragraph 6.2;\n(b) with respect to paragraphs 9 and 10, a FSP as defined in paragraph 6.2\nthat offers a personal financing product as defined in paragraph 6.2(a);\nand\n[page 4]\n(c) with respect to paragraph 11, a FSP as defined in paragraph 6.2 that\noffers a personal financing product as defined in paragraph 6.2(b)1.\n3.2 This Policy Document is not applicable to any of the following financing\nproducts -\n(a) financing for the purchase of residential and non-residential property;\n(b) vehicle financing;\n(c) credit card and credit card-i, including an easy payment plan using the\nsame credit limit;\n(d) charge card and charge card-i;\n(e) overdraft and revolving credit facilities with no fixed repayment or payment\ntenure;\n(f) micro-financing product or financing to a sole proprietor for purposes of its\nbusiness;\n(g) financing for the purchase of securities2;\n(h) financing granted to employees of FSPs;\n(i) pawnbroking or Ar-Rahnu; and\n(j) financing for education purposes.\n3.3 A personal financing product for which the mode of repayment is facilitated\nthrough a salary deduction scheme is included within the scope of this Policy\nDocument."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "10 General requirements",
+     "page_start": 8,
+     "page_end": 9,
+     "similarity": 0.7578,
+     "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer\u2019s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer\u2019s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named \u201cPersonal Loan under Refinancing (Secured against\nProperty)\u201d."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.7558,
+     "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer\u2019s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer\u2019s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer\u2019s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer\u2019s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM\u2019s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "1 Introduction",
+     "page_start": 3,
+     "page_end": 3,
+     "similarity": 0.7485,
+     "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.7248,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    }
+   ],
+   "warnings": []
+  },
+  "10": {
+   "question": "What is the maximum late payment charge a bank may impose on a credit card?",
+   "covered": false,
+   "answer": "The policy documents in the knowledge base do not cover this question.",
+   "claims": [],
+   "retrieved": [
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 12,
+     "page_end": 13,
+     "similarity": 0.7098,
+     "text": "[page 12]\ncurrent fees and charges on BNPL, including the LPC.\nS 11.11 A FSP shall ensure the LPC is imposed at an amount that only covers the\nactual costs8\nincurred for recovering overdue instalments from financial\nconsumers. In addition, a FSP must not set a minimum LPC.\nG 11.12 The LPC is not subject to the cap of 1% per annum under paragraph 5.9.1 of\nthe Guidelines on Imposition of Fees and Charges on Financial Products and\nServices. For an Islamic BNPL, the LPC is not subject to the cap of 1% per\n7\nIncluding any amendments or modifications made after the issuance date.\n8\nThis is consistent with the concept of ta\u2019widh under the Guidelines on Late Payment Charges for Islamic Financial\nInstitutions, whereby an Islamic financial institution shall be compensated up to the amount of actual cost\nincurred as a direct result of the delay in repayment by the financial consumer.\n[page 13]\nannum as specified in paragraph 5.2.2.A (i) of the Guidelines on Late Payment\nCharges for Islamic Financial Institutions.\nS 11.13 A FSP shall observe the following principles and requirements to ensure that\nthe LPC imposed on financial consumers is fair and reasonable -\n(a) the quantum of LPC shall not be excessive (i.e. disproportionate when\ncompared to the actual costs incurred for recovering overdue\ninstalments);\n(b) the LPC shall exclude costs that are not relevant to the recovery of\noverdue instalments, such as the cost of funding, marketing and\nadvertising, opportunity costs or any other operating costs not\nattributable to late payments by financial consumers;\n(c) any unpaid LPC shall not be added to the outstanding amount (i.e. there\nmust not be any compounding when computing LPC for the next\nrepayment cycle); and\n(d) the FSP shall not consider LPC as an additional source of income for a\nBNPL facility.\nS 11.14 The basis for deriving the LPC shall be properly documented and supported\nwith information relevant to the decision of a FSP. Such information shall be\nmade available upon request by BNM."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 11,
+     "page_end": 12,
+     "similarity": 0.6971,
+     "text": "[page 11]\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information.\nG 11.7 Notwithstanding paragraph 11.4, a FSP may set a lower cumulative BNPL\ncredit limit for determining when an affordability assessment is required.\nS 11.8 In carrying out the affordability assessment as required under paragraph 11.4,\na FSP shall -\n(a) obtain and verify the financial consumer\u2019s income; and\n(b) establish the financial consumer\u2019s overall indebtedness by obtaining\ninformation on the financial consumer\u2019s existing debt repayment\nobligations.\nFees and charges\nS 11.9 In determining the late payment charge (LPC) and any other fees imposed on\nfinancial consumers, a FSP shall comply with the requirements within the\nfollowing documents7\n, as the case may be -\n(a) Guidelines on Imposition of Fees and Charges on Financial Products\nand Services issued on 10 May 2012;\n(b) Operational Procedures for Submission of Application for the Imposition\nof Fees and Charges on Financial Products and Services issued on 23\nJanuary 2017; and\n(c) Guidelines on Late Payment Charges for Islamic Financial Institutions\nissued on 31 January 2013.\nS 11.10 In accordance with paragraph 5.1 of the Guidelines on Imposition of Fees and\nCharges on Financial Products and Services, a FSP shall obtain BNM\u2019s\napproval prior to introducing any fees and charges on BNPL or increasing the\ncurrent fees and charges on BNPL, including the LPC.\nS 11.11 A FSP shall ensure the LPC is imposed at an amount that only covers the\nactual costs8\nincurred for recovering overdue instalments from financial\nconsumers. In addition, a FSP must not set a minimum LPC."
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "11 Additional requirements on BNPL",
+     "page_start": 13,
+     "page_end": 14,
+     "similarity": 0.6854,
+     "text": "[page 13]\n(d) the FSP shall not consider LPC as an additional source of income for a\nBNPL facility.\nS 11.14 The basis for deriving the LPC shall be properly documented and supported\nwith information relevant to the decision of a FSP. Such information shall be\nmade available upon request by BNM.\nS 11.15 At the point of offering BNPL to financial consumers, a FSP shall clearly inform\nfinancial consumers about the imposition of LPC if they fail to make payment\nby the due date. The FSP shall also provide a simple illustration on when the\nLPC will be imposed and the amount of the LPC.\nS 11.16 A FSP shall send a reminder to financial consumers at least three calendar\ndays before the payment due date. In the reminder, the FSP shall clearly state\nthe amount due and that a LPC will be imposed if the payment is missed,\nincluding a simple illustration on when the LPC will be imposed as well as the\namount of the LPC.\nG 11.17 The reminder specified in paragraph 11.16 may be made to financial\nconsumers through the most effective communication channels such as short\nmessage service (SMS) or in-app notification.\nS 11.18 Subject to paragraph 11.19, in the event a financial consumer has missed\nthree consecutive payments for a purchase, a FSP shall suspend the\nconsumer\u2019s BNPL account from being further utilised for new transactions\nuntil the missed payments have been fully settled. In relation to paragraph\n11.16, the reminder notification sent by the FSP must clearly state that the\n[page 14]\nBNPL account will be suspended after a specified number of missed\npayments.\nG 11.19 A FSP may suspend a financial consumer\u2019s BNPL account from being further\nutilised even if the financial consumer has missed less than three payments\nfor a purchase, subject to the terms and conditions of the BNPL agreement.\nShariah requirements on Islamic BNPL"
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "SCHEDULE III: PAYMENT INSTRUMENTS",
+     "page_start": 95,
+     "page_end": 95,
+     "similarity": 0.6842,
+     "text": "[page 95]\nSCHEDULE III: PAYMENT INSTRUMENTS\nA FSP shall comply with disclosure requirements in respect of the relevant payment\ninstruments as provided under the Policy Documents on Credit Card, Credit Card-i,\nCharge Card, Charge Card-i, Debit Card and Debit Card-i."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "1 Loan/Financing Products",
+     "page_start": 30,
+     "page_end": 31,
+     "similarity": 0.6767,
+     "text": "[page 30]\ng. inform financial consumers of the services of Agensi Kaunseling Dan\nPengurusan Kredit (AKPK) by incorporating the following note in all\nreminders sent to the financial consumers in a legible font size:\nEnglish version\n\u201cAgensi Kaunseling Dan Pengurusan Kredit has been established by\nBank Negara Malaysia to provide free services on money management,\ncredit counselling, financial education and debt restructuring for\nindividuals.\u201d\n21 Under specific circumstances where financial consumers are not contactable, a FSP is considered to have fulfilled\nits obligation if such notice has been sent to the last known address of the consumers at least seven (7) calendar\ndays in advance before the outsourcing of the debt collection or the sale of the impaired loan/financing.\n[page 31]\nBahasa Melayu version\n\u201cAgensi Kaunseling Dan Pengurusan Kredit telah ditubuhkan oleh Bank\nNegara Malaysia untuk menyediakan perkhidmatan pengurusan\nkewangan, kaunseling kredit, pendidikan kewangan dan penstrukturan\nsemula pinjaman secara percuma kepada individu.\u201d"
+    },
+    {
+     "document": "BNM Personal Financing (2025)",
+     "section": "5 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6489,
+     "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+    },
+    {
+     "document": "BNM Product Transparency and Disclosure (2024)",
+     "section": "4 Effective date",
+     "page_start": 5,
+     "page_end": 5,
+     "similarity": 0.6331,
+     "text": "[page 5]\n4 Effective date\n4.1 This Policy Document comes into effect on 2 December 2024, except for the\nfollowing paragraphs which shall come into effect on the dates set out below-\n(a) Paragraph 11 which comes into effect on 1 January 2026;\n(b) Paragraph 12 which comes into effect on 1 July 2025;\n(c) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 July 2025 for new products;\n(d) Paragraphs 16.1 to 16.9, 16.12, 16.13 and 16.14 which come into effect on\n1 January 2026 for existing products."
+    }
+   ],
+   "warnings": []
+  }
+ },
+ "rows": {
+  "1": {
+   "id": 1,
+   "question": "What is the maximum tenure allowed for a personal financing product?",
+   "answerable": true,
+   "expected_pages": "BNM Personal Financing (2025) p. 8",
+   "covered": true,
+   "top_similarity": 0.8541,
+   "answer": "The tenure of a personal financing product must not exceed 10 years. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement applies to all new and additional personal financing applications received from the effective date of the policy document. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement applies to the restructuring or rescheduling of existing personal financing facilities which involve an increase in the amount of financing. [BNM Personal Financing (2025), p. 8] The maximum tenure requirement does not apply to existing personal financing products which are restructured or rescheduled based on the specific circumstances of a financial consumer, such as a distressed borrower, provided that the restructuring or rescheduling does not involve an increase in the amount of financing. [BNM Personal Financing (2025), p. 8]",
+   "claims": 4,
+   "hit": true,
+   "page_recall": 1.0,
+   "first_rank": 1,
+   "supported_claims": 4,
+   "correct": true,
+   "judge_notes": ""
+  }
+ }
+}

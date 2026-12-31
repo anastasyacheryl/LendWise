@@ -1,0 +1,49 @@
+[
+  {"id": 11, "question": "Must extra financing on a home loan that goes above the original home financing amount be treated as personal financing, and from what date?",
+   "expected": [{"document": "BNM Personal Financing (2025)", "page": 8}, {"document": "BNM Personal Financing (2025)", "page": 5}],
+   "facts": [
+     {"type": "fact", "text": "It must be treated as a personal financing product when it is for personal, domestic or household purposes (paragraph 10.3)"},
+     {"type": "date", "text": "This takes effect on 1 January 2027 (paragraph 5.1)"},
+     {"type": "exception", "text": "It does not apply to financing used solely for purposes such as renovation, legal fees, education or business (paragraph 10.5)"}]},
+  {"id": 12, "question": "Can a personal loan be designed so that the borrower repays the whole principal at the end from EPF savings?",
+   "expected": [{"document": "BNM Personal Financing (2025)", "page": 10}],
+   "facts": [
+     {"type": "fact", "text": "Offering such a product is prohibited (paragraph 10.16)"},
+     {"type": "condition", "text": "The prohibition covers products where the total or bulk of repayments is due only at the end of the tenure and is repaid from retirement funds, which include the EPF"}]},
+  {"id": 13, "question": "How much notice must a borrower get before revised terms or fees of a loan take effect, and in what form?",
+   "expected": [{"document": "BNM Product Transparency and Disclosure (2024)", "page": 30}],
+   "facts": [
+     {"type": "fact", "text": "At least 21 calendar days before the effective date (paragraph 1.3.3)"},
+     {"type": "condition", "text": "The notification must be in writing or electronic"}]},
+  {"id": 14, "question": "What must a bank do before it uses money in a borrower's savings account to settle an outstanding loan balance?",
+   "expected": [{"document": "BNM Product Transparency and Disclosure (2024)", "page": 30}],
+   "facts": [
+     {"type": "fact", "text": "Inform the consumer at least 7 calendar days in advance of the intention to set off (paragraph 1.3.4)"},
+     {"type": "condition", "text": "The bank may earmark the available funds only once the notice has been issued"}]},
+  {"id": 15, "question": "What notice must a borrower in arrears get before the debt is handed to a collection agency, and what applies if the borrower cannot be contacted?",
+   "expected": [{"document": "BNM Product Transparency and Disclosure (2024)", "page": 30}],
+   "facts": [
+     {"type": "fact", "text": "At least 7 calendar days in advance (paragraph 1.3.5)"},
+     {"type": "exception", "text": "If the borrower is not contactable, a notice sent to the last known address at least 7 calendar days in advance is enough (footnote 21)"}]},
+  {"id": 16, "question": "How long does a social guarantor get to reconsider before signing the guarantee, and does this also apply when the guarantor is the borrower's spouse?",
+   "expected": [{"document": "BNM Product Transparency and Disclosure (2024)", "page": 31}],
+   "facts": [
+     {"type": "fact", "text": "Five working days (paragraph 2.3.1)"},
+     {"type": "exception", "text": "The requirements do not apply when the guarantor is the borrower's spouse (paragraph 2.2)"}]},
+  {"id": 17, "question": "When may a bank take a social guarantor to court after the borrower defaults?",
+   "expected": [{"document": "BNM Product Transparency and Disclosure (2024)", "page": 32}],
+   "facts": [
+     {"type": "condition", "text": "Only after it has exhausted all modes of execution and enforcement against the borrower first (paragraph 2.5.1)"},
+     {"type": "date", "text": "It may act if the debt is still not recovered one year after legal action against the borrower began (paragraph 2.5.3)"}]},
+  {"id": 18, "question": "May a bank treat a loan applicant less favourably because of marital status, race or religion, and may it still charge customer segments different prices?",
+   "expected": [{"document": "BNM Fair Treatment of Financial Consumers (2024)", "page": 27}],
+   "facts": [
+     {"type": "fact", "text": "It must not treat consumers less favourably solely on the basis of arbitrary factors such as marital status, race or religion (paragraph 13.8)"},
+     {"type": "exception", "text": "Different pricing levels are still allowed where they reflect differentiated service levels or customer needs (paragraph 13.9)"}]},
+  {"id": 19, "question": "What is the maximum margin of financing for a borrower's third housing loan?",
+   "expected": [],
+   "facts": [{"type": "fact", "text": "Not in the documents"}]},
+  {"id": 20, "question": "What is the minimum monthly income a person needs to qualify for a personal loan?",
+   "expected": [],
+   "facts": [{"type": "fact", "text": "Not in the documents"}]}
+]

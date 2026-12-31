@@ -1,0 +1,67 @@
+{
+  "probability_of_default": 0.073,
+  "risk_band": "approve",
+  "base_probability": 0.1587,
+  "top_factors": [
+    {
+      "feature": "Interest",
+      "label": "Interest rate",
+      "value": "18.50%",
+      "contribution": -0.5617,
+      "effect": "decreases risk"
+    },
+    {
+      "feature": "PreviousRepaymentsBeforeLoan",
+      "label": "Amount repaid on previous loans",
+      "value": "RM 5,200",
+      "contribution": -0.3104,
+      "effect": "decreases risk"
+    },
+    {
+      "feature": "Education",
+      "label": "Education",
+      "value": "College or university",
+      "contribution": -0.1826,
+      "effect": "decreases risk"
+    },
+    {
+      "feature": "LoanDuration",
+      "label": "Loan tenure",
+      "value": "36 months",
+      "contribution": 0.1721,
+      "effect": "increases risk"
+    },
+    {
+      "feature": "HomeOwnershipType",
+      "label": "Living situation",
+      "value": "Renting, unfurnished",
+      "contribution": 0.1238,
+      "effect": "increases risk"
+    }
+  ],
+  "derived": {
+    "monthly_payment_rm": 546.06,
+    "total_income_rm": 4500.0,
+    "loan_to_income": 3.3333,
+    "installment_to_income": 0.1213,
+    "liabilities_to_income": 0.1333
+  },
+  "warnings": [],
+  "model": {
+    "model_file": "lendwise_model_production.joblib",
+    "train_years": [
+      2018,
+      2023
+    ],
+    "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+    "calibration_year_default_rate": 0.13783085861846353,
+    "thresholds": {
+      "approve_below": 0.18,
+      "reject_at_or_above": 0.36
+    },
+    "margin_of_conservatism": 0.0,
+    "fx_rate_myr_per_eur": 4.51,
+    "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+    "features": 34
+  }
+}

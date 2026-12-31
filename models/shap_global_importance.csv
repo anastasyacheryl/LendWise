@@ -1,0 +1,35 @@
+,mean_abs_shap,share_%,direction
+Interest,0.3612,21.9842,higher -> more risk
+HomeOwnershipType,0.1923,11.7057,categorical
+PreviousRepaymentsBeforeLoan,0.1421,8.6478,higher -> less risk
+AmountOfPreviousLoansBeforeLoan,0.1336,8.1296,higher -> more risk
+LoanDuration,0.1335,8.1266,higher -> more risk
+EmploymentDurationCurrentEmployer,0.0854,5.1988,categorical
+Education,0.0835,5.0834,categorical
+MonthlyPayment,0.0826,5.0281,higher -> more risk
+AppliedAmount,0.0739,4.4962,higher -> more risk
+Amount,0.0683,4.16,higher -> more risk
+NoOfPreviousLoansBeforeLoan,0.0477,2.903,mixed
+liabilities_to_income,0.044,2.6768,higher -> less risk
+ApplicationSignedHour,0.0393,2.3951,higher -> less risk
+NewCreditCustomer,0.0341,2.0739,higher -> more risk
+ExistingLiabilities,0.0334,2.0316,higher -> less risk
+LiabilitiesTotal,0.0321,1.9527,higher -> less risk
+loan_to_income,0.0172,1.0457,higher -> more risk
+IncomeTotal,0.0125,0.7614,higher -> more risk
+VerificationType,0.009,0.5465,categorical
+ApplicationSignedWeekday,0.0066,0.4023,higher -> less risk
+installment_to_income,0.0062,0.3752,higher -> more risk
+PreviousEarlyRepaymentsCountBeforeLoan,0.004,0.2449,higher -> less risk
+has_previous_loans,0.0005,0.0306,higher -> less risk
+IncomeFromPrincipalEmployer,0.0,0.0,constant
+IncomeFromPension,0.0,0.0,constant
+IncomeFromFamilyAllowance,0.0,0.0,constant
+RefinanceLiabilities,0.0,0.0,constant
+IncomeFromLeavePay,0.0,0.0,constant
+IncomeFromChildSupport,0.0,0.0,constant
+IncomeOther,0.0,0.0,constant
+IncomeFromSocialWelfare,0.0,0.0,constant
+DebtToIncome,0.0,0.0,constant
+FreeCash,0.0,0.0,constant
+OccupationArea,0.0,0.0,categorical

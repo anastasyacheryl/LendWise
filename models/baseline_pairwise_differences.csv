@@ -1,0 +1,7 @@
+Metric,Comparison,Difference,95% CI,Significant
+ROC-AUC,Random Forest - Logistic Regression,0.042,"[0.0375, 0.0468]",yes
+ROC-AUC,Random Forest - XGBoost,0.0059,"[0.0033, 0.0085]",yes
+ROC-AUC,Random Forest - LightGBM,0.0085,"[0.0059, 0.0110]",yes
+PR-AUC,Random Forest - Logistic Regression,0.0301,"[0.0262, 0.0338]",yes
+PR-AUC,Random Forest - XGBoost,0.0002,"[-0.0024, 0.0027]",no
+PR-AUC,Random Forest - LightGBM,0.0037,"[0.0012, 0.0061]",yes

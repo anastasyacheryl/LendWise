@@ -1,0 +1,113 @@
+{
+  "approve": {
+    "pd": 0.0991,
+    "band": "approve",
+    "base_pd": 0.1587,
+    "top_factors": [
+      {
+        "feature": "Interest",
+        "value": 19.9,
+        "contribution": -0.3903,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "HomeOwnershipType",
+        "value": "1",
+        "contribution": -0.222,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "Amount",
+        "value": 518.0,
+        "contribution": -0.1945,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "AmountOfPreviousLoansBeforeLoan",
+        "value": 0.0,
+        "contribution": -0.1417,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "liabilities_to_income",
+        "value": 0.0,
+        "contribution": 0.1094,
+        "effect": "increases risk"
+      }
+    ]
+  },
+  "review": {
+    "pd": 0.2262,
+    "band": "review",
+    "base_pd": 0.1587,
+    "top_factors": [
+      {
+        "feature": "MonthlyPayment",
+        "value": 382.61,
+        "contribution": 0.3874,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "LoanDuration",
+        "value": 12,
+        "contribution": -0.386,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "ApplicationSignedHour",
+        "value": 0,
+        "contribution": 0.3314,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "HomeOwnershipType",
+        "value": "1",
+        "contribution": -0.238,
+        "effect": "decreases risk"
+      },
+      {
+        "feature": "Amount",
+        "value": 4146.0,
+        "contribution": 0.1963,
+        "effect": "increases risk"
+      }
+    ]
+  },
+  "reject": {
+    "pd": 0.444,
+    "band": "reject",
+    "base_pd": 0.1587,
+    "top_factors": [
+      {
+        "feature": "Interest",
+        "value": 21.81,
+        "contribution": 0.7264,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "PreviousRepaymentsBeforeLoan",
+        "value": 0.0,
+        "contribution": 0.1557,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "Amount",
+        "value": 3189.0,
+        "contribution": 0.1235,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "HomeOwnershipType",
+        "value": "10",
+        "contribution": 0.0837,
+        "effect": "increases risk"
+      },
+      {
+        "feature": "EmploymentDurationCurrentEmployer",
+        "value": "UpTo1Year",
+        "contribution": 0.0776,
+        "effect": "increases risk"
+      }
+    ]
+  }
+}

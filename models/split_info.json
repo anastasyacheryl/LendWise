@@ -1,0 +1,5 @@
+{
+  "train": "LoanDate year <= 2021",
+  "test": "LoanDate year >= 2022",
+  "drop_country_features": true
+}

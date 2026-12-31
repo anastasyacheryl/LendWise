@@ -1,0 +1,6 @@
+Method,ROC-AUC,PR-AUC,Brier,Mean predicted
+Constant 10.3% (calibration-year rate),,,0.1179,0.1032
+A raw (train 2018-2020),0.6141,0.1947,0.1419,0.2856
+A calibrated,0.6141,0.1947,0.1162,0.0968
+B raw (train 2018-2021) - final,0.6494,0.2178,0.1353,0.2684
+B calibrated - final,0.6494,0.2178,0.1153,0.0894

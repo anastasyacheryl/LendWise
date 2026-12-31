@@ -1,0 +1,56 @@
+[
+  {
+    "id": "low_risk",
+    "label": "Low risk",
+    "message": "Please assess this application and explain the result.",
+    "application": {
+      "loan_amount_rm": 15000,
+      "loan_duration_months": 36,
+      "interest_rate_percent": 9,
+      "income_salary_rm": 6500,
+      "monthly_liabilities_rm": 600,
+      "existing_liabilities_count": 1,
+      "previous_loans_count": 2,
+      "previous_loans_amount_rm": 12000,
+      "previous_repayments_rm": 12500,
+      "verification_type": "income_and_expenses_verified",
+      "education": "higher",
+      "home_ownership": "owner",
+      "employment_duration": "MoreThan5Years"
+    }
+  },
+  {
+    "id": "borderline",
+    "label": "Borderline",
+    "message": "Please assess this application and explain the result.",
+    "application": {
+      "loan_amount_rm": 20000,
+      "loan_duration_months": 48,
+      "interest_rate_percent": 28,
+      "income_salary_rm": 4200,
+      "monthly_liabilities_rm": 900,
+      "existing_liabilities_count": 3,
+      "verification_type": "income_verified",
+      "education": "secondary",
+      "home_ownership": "tenant_furnished",
+      "employment_duration": "UpTo2Years"
+    }
+  },
+  {
+    "id": "high_risk",
+    "label": "High risk",
+    "message": "Please assess this application and explain the result.",
+    "application": {
+      "loan_amount_rm": 30000,
+      "loan_duration_months": 48,
+      "interest_rate_percent": 45,
+      "income_salary_rm": 2800,
+      "monthly_liabilities_rm": 1300,
+      "existing_liabilities_count": 6,
+      "verification_type": "income_unverified",
+      "education": "basic",
+      "home_ownership": "tenant_furnished",
+      "employment_duration": "UpTo1Year"
+    }
+  }
+]

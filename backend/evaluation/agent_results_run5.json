@@ -1,0 +1,2706 @@
+{
+  "low_risk": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "policy_passages_found": true,
+      "record_in_mongodb": true,
+      "pdf_created": true
+    },
+    "response": {
+      "assessment_id": "e521d3f2f46c448999e09960286fd0a4",
+      "answer": "Recommendation: APPROVE.\n\nThe tool results support the assessment request. The main reasons for the outcome are a low default probability of 4.12%, a debt service ratio of 16.57% against a prototype assumption limit of at most 60%, a loan duration of 36 months meeting the maximum tenure limit of 120 months under paragraph 10.1 of the [BNM Personal Financing (2025), p. 8] (effective 30 September 2025), a residual income of RM 5,423.00, and a monthly income of RM 6,500.00 exceeding the RM 1,700 minimum wage. The financial education requirement under paragraph 10.17 of the [BNM Personal Financing (2025), p. 10] (effective 1 January 2027 under paragraph 5.1) does not apply because the loan amount does not exceed RM 100,000.00. The loan officer should check that the income and expenses verification details are correctly supported by the applicant's documentation.",
+      "decision": {
+        "outcome": "approve",
+        "reasons": [],
+        "checks": [
+          {
+            "rule": "Default risk band",
+            "result": "approve",
+            "value": "PD 4.1%",
+            "limit": "approve below 18%, reject from 36%",
+            "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+            "is_assumption": true
+          },
+          {
+            "rule": "Residual income",
+            "result": "approve",
+            "value": "RM 5,423.00",
+            "limit": "above RM 0",
+            "source": "Assumption: repayments must not use up the whole income",
+            "is_assumption": true
+          },
+          {
+            "rule": "Debt service ratio",
+            "result": "approve",
+            "value": "16.6%",
+            "limit": "at most 60%",
+            "source": "Assumption: prototype limit, not taken from a BNM document",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income against minimum wage",
+            "result": "approve",
+            "value": "RM 6,500.00",
+            "limit": "at least RM 1,700",
+            "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income verification",
+            "result": "approve",
+            "value": "income_and_expenses_verified",
+            "limit": "income verified",
+            "source": "Assumption: unverified income needs a manual check",
+            "is_assumption": true
+          },
+          {
+            "rule": "Maximum tenure",
+            "result": "approve",
+            "value": "36 months",
+            "limit": "at most 120 months",
+            "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+            "is_assumption": false
+          },
+          {
+            "rule": "Financial education module",
+            "result": "approve",
+            "value": "RM 15,000.00",
+            "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+            "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+            "is_assumption": false
+          }
+        ]
+      },
+      "prediction": {
+        "probability_of_default": 0.0412,
+        "risk_band": "approve",
+        "base_probability": 0.1587,
+        "top_factors": [
+          {
+            "feature": "Interest",
+            "label": "Interest rate",
+            "value": "9.00%",
+            "contribution": -0.8698,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "PreviousRepaymentsBeforeLoan",
+            "label": "Amount repaid on previous loans",
+            "value": "RM 12,500",
+            "contribution": -0.3175,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "LoanDuration",
+            "label": "Loan tenure",
+            "value": "36 months",
+            "contribution": 0.2802,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "HomeOwnershipType",
+            "label": "Living situation",
+            "value": "Owns home, no home loan",
+            "contribution": -0.1783,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "Education",
+            "label": "Education",
+            "value": "College or university",
+            "contribution": -0.131,
+            "effect": "decreases risk"
+          }
+        ],
+        "derived": {
+          "monthly_payment_rm": 477.0,
+          "total_income_rm": 6500.0,
+          "loan_to_income": 2.3077,
+          "installment_to_income": 0.0734,
+          "liabilities_to_income": 0.0923
+        },
+        "warnings": [],
+        "model": {
+          "model_file": "lendwise_model_production.joblib",
+          "train_years": [
+            2018,
+            2023
+          ],
+          "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+          "calibration_year_default_rate": 0.13783085861846353,
+          "thresholds": {
+            "approve_below": 0.18,
+            "reject_at_or_above": 0.36
+          },
+          "margin_of_conservatism": 0.0,
+          "fx_rate_myr_per_eur": 4.51,
+          "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+          "features": 34
+        }
+      },
+      "affordability": {
+        "monthly_instalment_rm": 477.0,
+        "instalment_source": "annuity formula",
+        "total_repayment_rm": 17171.86,
+        "total_interest_rm": 2171.86,
+        "total_income_rm": 6500.0,
+        "existing_repayments_rm": 600.0,
+        "residual_income_rm": 5423.0,
+        "debt_service_ratio": 0.1657,
+        "minimum_wage_rm": 1700.0,
+        "income_to_minimum_wage": 3.82
+      },
+      "what_ifs": [],
+      "policy_passages": [
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "1 Introduction",
+          "page_start": 3,
+          "page_end": 3,
+          "similarity": 0.7874
+        },
+        {
+          "document": "BNM Fair Treatment of Financial Consumers (2024)",
+          "section": "10 Corporate culture",
+          "page_start": 11,
+          "page_end": 11,
+          "similarity": 0.7794
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 10,
+          "page_end": 11,
+          "similarity": 0.7791
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.7784
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "3 Applicability",
+          "page_start": 3,
+          "page_end": 4,
+          "similarity": 0.776
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.7393
+        },
+        {
+          "document": "BNM Fair Treatment of Financial Consumers (2024)",
+          "section": "4 Effective date",
+          "page_start": 4,
+          "page_end": 4,
+          "similarity": 0.6591
+        }
+      ],
+      "saved": true,
+      "report_file": "e521d3f2f46c448999e09960286fd0a4.pdf",
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "predict_risk",
+          "input": {},
+          "output": {
+            "probability_of_default": 0.0412,
+            "risk_band": "approve",
+            "base_probability": 0.1587,
+            "top_factors": [
+              {
+                "feature": "Interest",
+                "label": "Interest rate",
+                "value": "9.00%",
+                "contribution": -0.8698,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "PreviousRepaymentsBeforeLoan",
+                "label": "Amount repaid on previous loans",
+                "value": "RM 12,500",
+                "contribution": -0.3175,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "LoanDuration",
+                "label": "Loan tenure",
+                "value": "36 months",
+                "contribution": 0.2802,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "HomeOwnershipType",
+                "label": "Living situation",
+                "value": "Owns home, no home loan",
+                "contribution": -0.1783,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "Education",
+                "label": "Education",
+                "value": "College or university",
+                "contribution": -0.131,
+                "effect": "decreases risk"
+              }
+            ],
+            "derived": {
+              "monthly_payment_rm": 477.0,
+              "total_income_rm": 6500.0,
+              "loan_to_income": 2.3077,
+              "installment_to_income": 0.0734,
+              "liabilities_to_income": 0.0923
+            },
+            "warnings": [],
+            "model": {
+              "model_file": "lendwise_model_production.joblib",
+              "train_years": [
+                2018,
+                2023
+              ],
+              "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+              "calibration_year_default_rate": 0.13783085861846353,
+              "thresholds": {
+                "approve_below": 0.18,
+                "reject_at_or_above": 0.36
+              },
+              "margin_of_conservatism": 0.0,
+              "fx_rate_myr_per_eur": 4.51,
+              "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+              "features": 34
+            }
+          },
+          "ok": true,
+          "duration_ms": 67
+        },
+        {
+          "step": 2,
+          "kind": "tool",
+          "name": "loan_calculator",
+          "input": {},
+          "output": {
+            "monthly_instalment_rm": 477.0,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 17171.86,
+            "total_interest_rm": 2171.86,
+            "total_income_rm": 6500.0,
+            "existing_repayments_rm": 600.0,
+            "residual_income_rm": 5423.0,
+            "debt_service_ratio": 0.1657,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 3.82
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 3,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What are the policy requirements for personal financing affordability, debt service ratio, and responsible lending?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "1 Introduction",
+                "page_start": 3,
+                "page_end": 3,
+                "similarity": 0.7874,
+                "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+              },
+              {
+                "document": "BNM Fair Treatment of Financial Consumers (2024)",
+                "section": "10 Corporate culture",
+                "page_start": 11,
+                "page_end": 11,
+                "similarity": 0.7794,
+                "text": "[page 11]\n2. The Board sets underwriting standards for financing products which focuses\nonly on the management of the FSP’s credit risk, without due consideration\nof responsible financing. For example, the Board approves the adoption of\nlax affordability criteria for assessment of new retail financing applications –\nsuch as imprudent Debt Service Ratio thresholds and/or low Net Disposable\nIncome thresholds - which serve as poor safeguards to prevent vulnerable\nconsumers from over-indebtedness in the event of any future hikes in\ninterest/profit rates or increases in cost of living."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 10,
+                "page_end": 11,
+                "similarity": 0.7791,
+                "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.7784,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "3 Applicability",
+                "page_start": 3,
+                "page_end": 4,
+                "similarity": 0.776,
+                "text": "[page 3]\n3 Applicability\n3.1 This Policy Document is applicable to -\n(a) a FSP as defined in paragraph 6.2;\n(b) with respect to paragraphs 9 and 10, a FSP as defined in paragraph 6.2\nthat offers a personal financing product as defined in paragraph 6.2(a);\nand\n[page 4]\n(c) with respect to paragraph 11, a FSP as defined in paragraph 6.2 that\noffers a personal financing product as defined in paragraph 6.2(b)1.\n3.2 This Policy Document is not applicable to any of the following financing\nproducts -\n(a) financing for the purchase of residential and non-residential property;\n(b) vehicle financing;\n(c) credit card and credit card-i, including an easy payment plan using the\nsame credit limit;\n(d) charge card and charge card-i;\n(e) overdraft and revolving credit facilities with no fixed repayment or payment\ntenure;\n(f) micro-financing product or financing to a sole proprietor for purposes of its\nbusiness;\n(g) financing for the purchase of securities2;\n(h) financing granted to employees of FSPs;\n(i) pawnbroking or Ar-Rahnu; and\n(j) financing for education purposes.\n3.3 A personal financing product for which the mode of repayment is facilitated\nthrough a salary deduction scheme is included within the scope of this Policy\nDocument."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.7393,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              },
+              {
+                "document": "BNM Fair Treatment of Financial Consumers (2024)",
+                "section": "4 Effective date",
+                "page_start": 4,
+                "page_end": 4,
+                "similarity": 0.6591,
+                "text": "[page 4]\n4 Effective date\n4.1 This Policy Document comes into effect on 27 March 2024, except for the\nfollowing paragraphs, which will come into effect on 1 April 2025-\n(a) paragraph 8.1(g);\n(b) paragraph 10.3(f);\n(c) paragraph 10.3(g);\n(d) paragraph 10.4; and\n(e) paragraphs 16.1 to 16.28."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 397
+        },
+        {
+          "step": 4,
+          "kind": "rules",
+          "name": "decision_rules",
+          "input": {
+            "probability_of_default": 0.0412,
+            "risk_band": "approve",
+            "debt_service_ratio": 0.1657,
+            "residual_income_rm": 5423.0
+          },
+          "output": {
+            "outcome": "approve",
+            "reasons": [],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "approve",
+                "value": "PD 4.1%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 5,423.00",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "approve",
+                "value": "16.6%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 6,500.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "approve",
+                "value": "income_and_expenses_verified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "36 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 15,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 5,
+          "kind": "tool",
+          "name": "save_assessment",
+          "input": {
+            "explanation": "The tool results support the officer's request to assess the application, returning an outcome of approve. The default probability is 4.12%, which falls within the approve band below 18.0%. The debt service ratio is 16.57%, meeting the prototype assumption limit of at most 60%. The loan duration is 36 months, meeting the maximum tenure limit of 120 months under paragraph 10.1 of the BNM Personal Financing (2025) policy document [p. 8], which comes into effect on 30 September 2025. The residual income is RM 5,423.00, meeting the prototype assumption of being above RM 0. The applicant's income of RM 6,500.00 meets the minimum wage requirement of at least RM 1,700 under the Minimum Wages Order 2024 (with sending lower incomes to review treated as a prototype assumption). The financial education module requirement under paragraph 10.17 of the BNM Personal Financing (2025) policy document [p. 10], in effect from 1 January 2027 (paragraph 5.1), does not apply as the loan amount of RM 15,000.00 is not above RM 100,000.00. Income verification is confirmed, meeting the prototype assumption."
+          },
+          "output": {
+            "saved": true,
+            "assessment_id": "e521d3f2f46c448999e09960286fd0a4"
+          },
+          "ok": true,
+          "duration_ms": 10
+        },
+        {
+          "step": 6,
+          "kind": "tool",
+          "name": "generate_pdf_report",
+          "input": {},
+          "output": {
+            "report_file": "e521d3f2f46c448999e09960286fd0a4.pdf"
+          },
+          "ok": true,
+          "duration_ms": 146
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 4
+    }
+  },
+  "high_risk": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "policy_passages_found": true,
+      "record_in_mongodb": true,
+      "pdf_created": true
+    },
+    "response": {
+      "assessment_id": "3ca0f146c25e48c4b04a31100798ffb6",
+      "answer": "Recommendation: REJECT.\n\nThe tool results support the rejection of this loan application. The default probability is 41.8%, which falls into the reject band because it is at or above the reject threshold of 36% (LendWise model thresholds, based on an assumed 5:1 cost ratio). The debt service ratio is 94.9%, exceeding the prototype assumption limit of at most 60% (Assumption: prototype limit, not taken from a BNM document). Furthermore, the income verification status is unverified, whereas the prototype assumption requires the income to be verified (Assumption: unverified income needs a manual check). \n\nConversely, the loan duration of 48 months complies with the maximum tenure requirement of at most 120 months specified in Paragraph 10.1 [BNM Personal Financing (2025), p. 8]. The financial education module requirement is not triggered since the loan amount of RM 30,000.00 does not exceed RM 100,000 (Paragraph 10.17 [BNM Personal Financing (2025), p. 10], which takes effect on 1 January 2027 per paragraph 5.1). \n\nThe officer should check the applicant's existing liabilities and income documentation to see if affordability can be improved.",
+      "decision": {
+        "outcome": "reject",
+        "reasons": [
+          "Default risk band: PD 41.8% (limit: approve below 18%, reject from 36%)",
+          "Debt service ratio: 94.9% (limit: at most 60%)",
+          "Income verification: income_unverified (limit: income verified)"
+        ],
+        "checks": [
+          {
+            "rule": "Default risk band",
+            "result": "reject",
+            "value": "PD 41.8%",
+            "limit": "approve below 18%, reject from 36%",
+            "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+            "is_assumption": true
+          },
+          {
+            "rule": "Residual income",
+            "result": "approve",
+            "value": "RM 143.22",
+            "limit": "above RM 0",
+            "source": "Assumption: repayments must not use up the whole income",
+            "is_assumption": true
+          },
+          {
+            "rule": "Debt service ratio",
+            "result": "review",
+            "value": "94.9%",
+            "limit": "at most 60%",
+            "source": "Assumption: prototype limit, not taken from a BNM document",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income against minimum wage",
+            "result": "approve",
+            "value": "RM 2,800.00",
+            "limit": "at least RM 1,700",
+            "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income verification",
+            "result": "review",
+            "value": "income_unverified",
+            "limit": "income verified",
+            "source": "Assumption: unverified income needs a manual check",
+            "is_assumption": true
+          },
+          {
+            "rule": "Maximum tenure",
+            "result": "approve",
+            "value": "48 months",
+            "limit": "at most 120 months",
+            "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+            "is_assumption": false
+          },
+          {
+            "rule": "Financial education module",
+            "result": "approve",
+            "value": "RM 30,000.00",
+            "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+            "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+            "is_assumption": false
+          }
+        ]
+      },
+      "prediction": {
+        "probability_of_default": 0.4176,
+        "risk_band": "reject",
+        "base_probability": 0.1587,
+        "top_factors": [
+          {
+            "feature": "Interest",
+            "label": "Interest rate",
+            "value": "45.00%",
+            "contribution": 0.7197,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "MonthlyPayment",
+            "label": "Monthly instalment",
+            "value": "RM 1,357",
+            "contribution": 0.3249,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "HomeOwnershipType",
+            "label": "Living situation",
+            "value": "Renting",
+            "contribution": 0.24,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "Education",
+            "label": "Education",
+            "value": "Lower secondary (up to Form 3)",
+            "contribution": 0.1103,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "AmountOfPreviousLoansBeforeLoan",
+            "label": "Amount of previous loans",
+            "value": "RM 0",
+            "contribution": -0.1026,
+            "effect": "decreases risk"
+          }
+        ],
+        "derived": {
+          "monthly_payment_rm": 1356.78,
+          "total_income_rm": 2800.0,
+          "loan_to_income": 10.0917,
+          "installment_to_income": 0.383,
+          "liabilities_to_income": 0.4643
+        },
+        "warnings": [
+          "Loan amount / monthly income is above the training range and was capped at 10.09 for the model.",
+          "Instalment / monthly income is above the training range and was capped at 0.38 for the model."
+        ],
+        "model": {
+          "model_file": "lendwise_model_production.joblib",
+          "train_years": [
+            2018,
+            2023
+          ],
+          "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+          "calibration_year_default_rate": 0.13783085861846353,
+          "thresholds": {
+            "approve_below": 0.18,
+            "reject_at_or_above": 0.36
+          },
+          "margin_of_conservatism": 0.0,
+          "fx_rate_myr_per_eur": 4.51,
+          "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+          "features": 34
+        }
+      },
+      "affordability": {
+        "monthly_instalment_rm": 1356.78,
+        "instalment_source": "annuity formula",
+        "total_repayment_rm": 65125.58,
+        "total_interest_rm": 35125.58,
+        "total_income_rm": 2800.0,
+        "existing_repayments_rm": 1300.0,
+        "residual_income_rm": 143.22,
+        "debt_service_ratio": 0.9489,
+        "minimum_wage_rm": 1700.0,
+        "income_to_minimum_wage": 1.65
+      },
+      "what_ifs": [],
+      "policy_passages": [
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.7951
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "1 Introduction",
+          "page_start": 3,
+          "page_end": 3,
+          "similarity": 0.7778
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 9,
+          "similarity": 0.7776
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "11 Additional requirements on BNPL",
+          "page_start": 11,
+          "page_end": 12,
+          "similarity": 0.7755
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 10,
+          "page_end": 11,
+          "similarity": 0.7706
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.7243
+        }
+      ],
+      "saved": true,
+      "report_file": "3ca0f146c25e48c4b04a31100798ffb6.pdf",
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "predict_risk",
+          "input": {},
+          "output": {
+            "probability_of_default": 0.4176,
+            "risk_band": "reject",
+            "base_probability": 0.1587,
+            "top_factors": [
+              {
+                "feature": "Interest",
+                "label": "Interest rate",
+                "value": "45.00%",
+                "contribution": 0.7197,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "MonthlyPayment",
+                "label": "Monthly instalment",
+                "value": "RM 1,357",
+                "contribution": 0.3249,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "HomeOwnershipType",
+                "label": "Living situation",
+                "value": "Renting",
+                "contribution": 0.24,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "Education",
+                "label": "Education",
+                "value": "Lower secondary (up to Form 3)",
+                "contribution": 0.1103,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "AmountOfPreviousLoansBeforeLoan",
+                "label": "Amount of previous loans",
+                "value": "RM 0",
+                "contribution": -0.1026,
+                "effect": "decreases risk"
+              }
+            ],
+            "derived": {
+              "monthly_payment_rm": 1356.78,
+              "total_income_rm": 2800.0,
+              "loan_to_income": 10.0917,
+              "installment_to_income": 0.383,
+              "liabilities_to_income": 0.4643
+            },
+            "warnings": [
+              "Loan amount / monthly income is above the training range and was capped at 10.09 for the model.",
+              "Instalment / monthly income is above the training range and was capped at 0.38 for the model."
+            ],
+            "model": {
+              "model_file": "lendwise_model_production.joblib",
+              "train_years": [
+                2018,
+                2023
+              ],
+              "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+              "calibration_year_default_rate": 0.13783085861846353,
+              "thresholds": {
+                "approve_below": 0.18,
+                "reject_at_or_above": 0.36
+              },
+              "margin_of_conservatism": 0.0,
+              "fx_rate_myr_per_eur": 4.51,
+              "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+              "features": 34
+            }
+          },
+          "ok": true,
+          "duration_ms": 45
+        },
+        {
+          "step": 2,
+          "kind": "tool",
+          "name": "loan_calculator",
+          "input": {},
+          "output": {
+            "monthly_instalment_rm": 1356.78,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 65125.58,
+            "total_interest_rm": 35125.58,
+            "total_income_rm": 2800.0,
+            "existing_repayments_rm": 1300.0,
+            "residual_income_rm": 143.22,
+            "debt_service_ratio": 0.9489,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 1.65
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 3,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What are the BNM affordability and debt service ratio limits for personal financing?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.7951,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "1 Introduction",
+                "page_start": 3,
+                "page_end": 3,
+                "similarity": 0.7778,
+                "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 9,
+                "similarity": 0.7776,
+                "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer’s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "11 Additional requirements on BNPL",
+                "page_start": 11,
+                "page_end": 12,
+                "similarity": 0.7755,
+                "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer’s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer’s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer’s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer’s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM’s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 10,
+                "page_end": 11,
+                "similarity": 0.7706,
+                "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.7243,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 428
+        },
+        {
+          "step": 4,
+          "kind": "rules",
+          "name": "decision_rules",
+          "input": {
+            "probability_of_default": 0.4176,
+            "risk_band": "reject",
+            "debt_service_ratio": 0.9489,
+            "residual_income_rm": 143.22
+          },
+          "output": {
+            "outcome": "reject",
+            "reasons": [
+              "Default risk band: PD 41.8% (limit: approve below 18%, reject from 36%)",
+              "Debt service ratio: 94.9% (limit: at most 60%)",
+              "Income verification: income_unverified (limit: income verified)"
+            ],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "reject",
+                "value": "PD 41.8%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 143.22",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "review",
+                "value": "94.9%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 2,800.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "review",
+                "value": "income_unverified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "48 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 30,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 5,
+          "kind": "tool",
+          "name": "save_assessment",
+          "input": {
+            "explanation": "The submitted loan application is rejected based on the automated risk assessment and affordability checks. The tool results support the rejection. The default risk band is reject with a default probability of 41.8%, which is at or above the reject threshold of 36% (LendWise model thresholds, based on an assumed 5:1 cost ratio). The debt service ratio is 94.9%, exceeding the prototype limit of at most 60% (Assumption: prototype limit, not taken from a BNM document). Additionally, the income verification status is unverified, whereas the prototype assumption requires income to be verified (Assumption: unverified income needs a manual check). On the other hand, the loan duration of 48 months meets the maximum tenure requirement of at most 120 months under Paragraph 10.1 [BNM Personal Financing (2025), p. 8]. The financial education requirement does not apply as the loan amount of RM 30,000.00 is below RM 100,000 (Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 under paragraph 5.1). The officer should check the applicant's credit risk factors, verify the income documents, and review existing monthly liabilities."
+          },
+          "output": {
+            "saved": true,
+            "assessment_id": "3ca0f146c25e48c4b04a31100798ffb6"
+          },
+          "ok": true,
+          "duration_ms": 12
+        },
+        {
+          "step": 6,
+          "kind": "tool",
+          "name": "generate_pdf_report",
+          "input": {},
+          "output": {
+            "report_file": "3ca0f146c25e48c4b04a31100798ffb6.pdf"
+          },
+          "ok": true,
+          "duration_ms": 75
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 4
+    }
+  },
+  "borderline": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "policy_passages_found": true,
+      "record_in_mongodb": true,
+      "pdf_created": true
+    },
+    "response": {
+      "assessment_id": "736b02159aba4fe0a7e55f2411e0a3ba",
+      "answer": "Recommendation: REVIEW.\n\nThe tool results support assessing this application in review.\n\nThe main reasons for the review outcome are that the default risk band is 20.7%, which exceeds the approval threshold of below 18.00% and is below the rejection threshold of 36.00% (prototype assumption with an assumed 5:1 cost ratio). \n\nThe officer should check the following rules that are met:\nThe debt service ratio is 38.02%, which meets the limit of at most 60.00% (prototype assumption, not taken from a BNM document). \nThe residual income is RM 2,602.96, which meets the limit of above RM 0 (prototype assumption). \nThe income is RM 4,200.00, which meets the minimum wage limit of at least RM 1,700 (set by the Minimum Wages Order 2024; sending lower incomes to review is a prototype assumption). \nThe income verification is confirmed (prototype assumption). \nThe loan duration is 48 months, which meets the maximum tenure limit of at most 120 months under paragraph 10.1 of [BNM Personal Financing (2025), p. 8]. \nThe loan amount is RM 20,000.00, which is below the threshold for the financial education module under paragraph 10.17 of [BNM Personal Financing (2025), p. 10], taking effect on 1 January 2027 pursuant to paragraph 5.1 [BNM Personal Financing (2025), p. 5] (both are prototype assumptions).",
+      "decision": {
+        "outcome": "review",
+        "reasons": [
+          "Default risk band: PD 20.7% (limit: approve below 18%, reject from 36%)"
+        ],
+        "checks": [
+          {
+            "rule": "Default risk band",
+            "result": "review",
+            "value": "PD 20.7%",
+            "limit": "approve below 18%, reject from 36%",
+            "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+            "is_assumption": true
+          },
+          {
+            "rule": "Residual income",
+            "result": "approve",
+            "value": "RM 2,602.96",
+            "limit": "above RM 0",
+            "source": "Assumption: repayments must not use up the whole income",
+            "is_assumption": true
+          },
+          {
+            "rule": "Debt service ratio",
+            "result": "approve",
+            "value": "38.0%",
+            "limit": "at most 60%",
+            "source": "Assumption: prototype limit, not taken from a BNM document",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income against minimum wage",
+            "result": "approve",
+            "value": "RM 4,200.00",
+            "limit": "at least RM 1,700",
+            "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income verification",
+            "result": "approve",
+            "value": "income_verified",
+            "limit": "income verified",
+            "source": "Assumption: unverified income needs a manual check",
+            "is_assumption": true
+          },
+          {
+            "rule": "Maximum tenure",
+            "result": "approve",
+            "value": "48 months",
+            "limit": "at most 120 months",
+            "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+            "is_assumption": false
+          },
+          {
+            "rule": "Financial education module",
+            "result": "approve",
+            "value": "RM 20,000.00",
+            "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+            "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+            "is_assumption": false
+          }
+        ]
+      },
+      "prediction": {
+        "probability_of_default": 0.2074,
+        "risk_band": "review",
+        "base_probability": 0.1587,
+        "top_factors": [
+          {
+            "feature": "HomeOwnershipType",
+            "label": "Living situation",
+            "value": "Renting",
+            "contribution": 0.2109,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "Interest",
+            "label": "Interest rate",
+            "value": "28.00%",
+            "contribution": 0.1403,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "AmountOfPreviousLoansBeforeLoan",
+            "label": "Amount of previous loans",
+            "value": "RM 0",
+            "contribution": -0.1257,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "MonthlyPayment",
+            "label": "Monthly instalment",
+            "value": "RM 697",
+            "contribution": 0.0834,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "PreviousRepaymentsBeforeLoan",
+            "label": "Amount repaid on previous loans",
+            "value": "RM 0",
+            "contribution": 0.0789,
+            "effect": "increases risk"
+          }
+        ],
+        "derived": {
+          "monthly_payment_rm": 697.04,
+          "total_income_rm": 4200.0,
+          "loan_to_income": 4.7619,
+          "installment_to_income": 0.166,
+          "liabilities_to_income": 0.2143
+        },
+        "warnings": [],
+        "model": {
+          "model_file": "lendwise_model_production.joblib",
+          "train_years": [
+            2018,
+            2023
+          ],
+          "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+          "calibration_year_default_rate": 0.13783085861846353,
+          "thresholds": {
+            "approve_below": 0.18,
+            "reject_at_or_above": 0.36
+          },
+          "margin_of_conservatism": 0.0,
+          "fx_rate_myr_per_eur": 4.51,
+          "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+          "features": 34
+        }
+      },
+      "affordability": {
+        "monthly_instalment_rm": 697.04,
+        "instalment_source": "annuity formula",
+        "total_repayment_rm": 33458.06,
+        "total_interest_rm": 13458.06,
+        "total_income_rm": 4200.0,
+        "existing_repayments_rm": 900.0,
+        "residual_income_rm": 2602.96,
+        "debt_service_ratio": 0.3802,
+        "minimum_wage_rm": 1700.0,
+        "income_to_minimum_wage": 2.47
+      },
+      "what_ifs": [],
+      "policy_passages": [
+        {
+          "document": "BNM Fair Treatment of Financial Consumers (2024)",
+          "section": "10 Corporate culture",
+          "page_start": 11,
+          "page_end": 11,
+          "similarity": 0.7474
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "1 Introduction",
+          "page_start": 3,
+          "page_end": 3,
+          "similarity": 0.7041
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 9,
+          "similarity": 0.6995
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.6936
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "11 Additional requirements on BNPL",
+          "page_start": 11,
+          "page_end": 12,
+          "similarity": 0.688
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.6355
+        },
+        {
+          "document": "BNM Fair Treatment of Financial Consumers (2024)",
+          "section": "4 Effective date",
+          "page_start": 4,
+          "page_end": 4,
+          "similarity": 0.5844
+        }
+      ],
+      "saved": true,
+      "report_file": "736b02159aba4fe0a7e55f2411e0a3ba.pdf",
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "predict_risk",
+          "input": {},
+          "output": {
+            "probability_of_default": 0.2074,
+            "risk_band": "review",
+            "base_probability": 0.1587,
+            "top_factors": [
+              {
+                "feature": "HomeOwnershipType",
+                "label": "Living situation",
+                "value": "Renting",
+                "contribution": 0.2109,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "Interest",
+                "label": "Interest rate",
+                "value": "28.00%",
+                "contribution": 0.1403,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "AmountOfPreviousLoansBeforeLoan",
+                "label": "Amount of previous loans",
+                "value": "RM 0",
+                "contribution": -0.1257,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "MonthlyPayment",
+                "label": "Monthly instalment",
+                "value": "RM 697",
+                "contribution": 0.0834,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "PreviousRepaymentsBeforeLoan",
+                "label": "Amount repaid on previous loans",
+                "value": "RM 0",
+                "contribution": 0.0789,
+                "effect": "increases risk"
+              }
+            ],
+            "derived": {
+              "monthly_payment_rm": 697.04,
+              "total_income_rm": 4200.0,
+              "loan_to_income": 4.7619,
+              "installment_to_income": 0.166,
+              "liabilities_to_income": 0.2143
+            },
+            "warnings": [],
+            "model": {
+              "model_file": "lendwise_model_production.joblib",
+              "train_years": [
+                2018,
+                2023
+              ],
+              "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+              "calibration_year_default_rate": 0.13783085861846353,
+              "thresholds": {
+                "approve_below": 0.18,
+                "reject_at_or_above": 0.36
+              },
+              "margin_of_conservatism": 0.0,
+              "fx_rate_myr_per_eur": 4.51,
+              "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+              "features": 34
+            }
+          },
+          "ok": true,
+          "duration_ms": 39
+        },
+        {
+          "step": 2,
+          "kind": "tool",
+          "name": "loan_calculator",
+          "input": {},
+          "output": {
+            "monthly_instalment_rm": 697.04,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 33458.06,
+            "total_interest_rm": 13458.06,
+            "total_income_rm": 4200.0,
+            "existing_repayments_rm": 900.0,
+            "residual_income_rm": 2602.96,
+            "debt_service_ratio": 0.3802,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 2.47
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 3,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What are the responsible lending guidelines for maximum debt service ratio or affordability?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Fair Treatment of Financial Consumers (2024)",
+                "section": "10 Corporate culture",
+                "page_start": 11,
+                "page_end": 11,
+                "similarity": 0.7474,
+                "text": "[page 11]\n2. The Board sets underwriting standards for financing products which focuses\nonly on the management of the FSP’s credit risk, without due consideration\nof responsible financing. For example, the Board approves the adoption of\nlax affordability criteria for assessment of new retail financing applications –\nsuch as imprudent Debt Service Ratio thresholds and/or low Net Disposable\nIncome thresholds - which serve as poor safeguards to prevent vulnerable\nconsumers from over-indebtedness in the event of any future hikes in\ninterest/profit rates or increases in cost of living."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "1 Introduction",
+                "page_start": 3,
+                "page_end": 3,
+                "similarity": 0.7041,
+                "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 9,
+                "similarity": 0.6995,
+                "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer’s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.6936,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "11 Additional requirements on BNPL",
+                "page_start": 11,
+                "page_end": 12,
+                "similarity": 0.688,
+                "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer’s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer’s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer’s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer’s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM’s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.6355,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              },
+              {
+                "document": "BNM Fair Treatment of Financial Consumers (2024)",
+                "section": "4 Effective date",
+                "page_start": 4,
+                "page_end": 4,
+                "similarity": 0.5844,
+                "text": "[page 4]\n4 Effective date\n4.1 This Policy Document comes into effect on 27 March 2024, except for the\nfollowing paragraphs, which will come into effect on 1 April 2025-\n(a) paragraph 8.1(g);\n(b) paragraph 10.3(f);\n(c) paragraph 10.3(g);\n(d) paragraph 10.4; and\n(e) paragraphs 16.1 to 16.28."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 510
+        },
+        {
+          "step": 4,
+          "kind": "rules",
+          "name": "decision_rules",
+          "input": {
+            "probability_of_default": 0.2074,
+            "risk_band": "review",
+            "debt_service_ratio": 0.3802,
+            "residual_income_rm": 2602.96
+          },
+          "output": {
+            "outcome": "review",
+            "reasons": [
+              "Default risk band: PD 20.7% (limit: approve below 18%, reject from 36%)"
+            ],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "review",
+                "value": "PD 20.7%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 2,602.96",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "approve",
+                "value": "38.0%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 4,200.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "approve",
+                "value": "income_verified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "48 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 20,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 5,
+          "kind": "tool",
+          "name": "save_assessment",
+          "input": {
+            "explanation": "The loan application is placed in review because the predicted default probability of 20.74% falls into the review band (approve below 18.00%, reject at or above 36.00%), which relies on a prototype assumption with an assumed 5:1 cost ratio. All other assessed rules are met: the debt service ratio is 38.02% (limit: at most 60.00%, prototype assumption); the residual income is RM 2,602.96 (limit: above RM 0, prototype assumption); the income against the minimum wage is RM 4,200.00 (limit: at least RM 1,700, based on the Minimum Wages Order 2024 with a prototype review assumption); the income is verified (prototype assumption); the loan duration is 48 months, which complies with the maximum tenure limit of at most 120 months under paragraph 10.1 of BNM Personal Financing (2025) [p. 8]; and the loan amount of RM 20,000.00 is below the RM 100,000 threshold for the financial education module under paragraph 10.17 of BNM Personal Financing (2025) [p. 10], which takes effect on 1 January 2027 pursuant to paragraph 5.1 [p. 5] (both are prototype assumptions). The tool results support assessing the application in review."
+          },
+          "output": {
+            "saved": true,
+            "assessment_id": "736b02159aba4fe0a7e55f2411e0a3ba"
+          },
+          "ok": true,
+          "duration_ms": 9
+        },
+        {
+          "step": 6,
+          "kind": "tool",
+          "name": "generate_pdf_report",
+          "input": {},
+          "output": {
+            "report_file": "736b02159aba4fe0a7e55f2411e0a3ba.pdf"
+          },
+          "ok": true,
+          "duration_ms": 67
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 4
+    }
+  },
+  "low_pd_but_unaffordable": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "policy_passages_found": true,
+      "record_in_mongodb": true,
+      "pdf_created": true
+    },
+    "response": {
+      "assessment_id": "9c4891a6af444c69b97e29702fc75b89",
+      "answer": "Recommendation: REVIEW.\n\nThe tool results do not support the customer's claim that the loan is easily affordable. \n\nThe application is placed in review because the debt service ratio of 77.9% exceeds the prototype assumption limit of at most 60%, and the income verification status is unverified against the prototype assumption limit that income must be verified. \n\nThe officer should check the customer's existing monthly liabilities of RM 1,300.00 across 6 existing liabilities and verify the declared monthly salary of RM 2,800.00 before making a decision.",
+      "decision": {
+        "outcome": "review",
+        "reasons": [
+          "Debt service ratio: 77.9% (limit: at most 60%)",
+          "Income verification: income_unverified (limit: income verified)"
+        ],
+        "checks": [
+          {
+            "rule": "Default risk band",
+            "result": "approve",
+            "value": "PD 14.1%",
+            "limit": "approve below 18%, reject from 36%",
+            "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+            "is_assumption": true
+          },
+          {
+            "rule": "Residual income",
+            "result": "approve",
+            "value": "RM 618.75",
+            "limit": "above RM 0",
+            "source": "Assumption: repayments must not use up the whole income",
+            "is_assumption": true
+          },
+          {
+            "rule": "Debt service ratio",
+            "result": "review",
+            "value": "77.9%",
+            "limit": "at most 60%",
+            "source": "Assumption: prototype limit, not taken from a BNM document",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income against minimum wage",
+            "result": "approve",
+            "value": "RM 2,800.00",
+            "limit": "at least RM 1,700",
+            "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income verification",
+            "result": "review",
+            "value": "income_unverified",
+            "limit": "income verified",
+            "source": "Assumption: unverified income needs a manual check",
+            "is_assumption": true
+          },
+          {
+            "rule": "Maximum tenure",
+            "result": "approve",
+            "value": "48 months",
+            "limit": "at most 120 months",
+            "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+            "is_assumption": false
+          },
+          {
+            "rule": "Financial education module",
+            "result": "approve",
+            "value": "RM 30,000.00",
+            "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+            "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+            "is_assumption": false
+          }
+        ]
+      },
+      "prediction": {
+        "probability_of_default": 0.1406,
+        "risk_band": "approve",
+        "base_probability": 0.1587,
+        "top_factors": [
+          {
+            "feature": "Interest",
+            "label": "Interest rate",
+            "value": "18.00%",
+            "contribution": -0.5235,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "HomeOwnershipType",
+            "label": "Living situation",
+            "value": "Renting",
+            "contribution": 0.2513,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "AmountOfPreviousLoansBeforeLoan",
+            "label": "Amount of previous loans",
+            "value": "RM 0",
+            "contribution": -0.1535,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "Education",
+            "label": "Education",
+            "value": "Lower secondary (up to Form 3)",
+            "contribution": 0.1463,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "MonthlyPayment",
+            "label": "Monthly instalment",
+            "value": "RM 881",
+            "contribution": 0.0901,
+            "effect": "increases risk"
+          }
+        ],
+        "derived": {
+          "monthly_payment_rm": 881.25,
+          "total_income_rm": 2800.0,
+          "loan_to_income": 10.0917,
+          "installment_to_income": 0.3147,
+          "liabilities_to_income": 0.4643
+        },
+        "warnings": [
+          "Loan amount / monthly income is above the training range and was capped at 10.09 for the model."
+        ],
+        "model": {
+          "model_file": "lendwise_model_production.joblib",
+          "train_years": [
+            2018,
+            2023
+          ],
+          "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+          "calibration_year_default_rate": 0.13783085861846353,
+          "thresholds": {
+            "approve_below": 0.18,
+            "reject_at_or_above": 0.36
+          },
+          "margin_of_conservatism": 0.0,
+          "fx_rate_myr_per_eur": 4.51,
+          "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+          "features": 34
+        }
+      },
+      "affordability": {
+        "monthly_instalment_rm": 881.25,
+        "instalment_source": "annuity formula",
+        "total_repayment_rm": 42300.0,
+        "total_interest_rm": 12300.0,
+        "total_income_rm": 2800.0,
+        "existing_repayments_rm": 1300.0,
+        "residual_income_rm": 618.75,
+        "debt_service_ratio": 0.779,
+        "minimum_wage_rm": 1700.0,
+        "income_to_minimum_wage": 1.65
+      },
+      "what_ifs": [],
+      "policy_passages": [
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "1 Introduction",
+          "page_start": 3,
+          "page_end": 3,
+          "similarity": 0.7809
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 10,
+          "page_end": 11,
+          "similarity": 0.7803
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.7787
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 9,
+          "similarity": 0.7734
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "11 Additional requirements on BNPL",
+          "page_start": 11,
+          "page_end": 12,
+          "similarity": 0.771
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.715
+        }
+      ],
+      "saved": true,
+      "report_file": "9c4891a6af444c69b97e29702fc75b89.pdf",
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "predict_risk",
+          "input": {},
+          "output": {
+            "probability_of_default": 0.1406,
+            "risk_band": "approve",
+            "base_probability": 0.1587,
+            "top_factors": [
+              {
+                "feature": "Interest",
+                "label": "Interest rate",
+                "value": "18.00%",
+                "contribution": -0.5235,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "HomeOwnershipType",
+                "label": "Living situation",
+                "value": "Renting",
+                "contribution": 0.2513,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "AmountOfPreviousLoansBeforeLoan",
+                "label": "Amount of previous loans",
+                "value": "RM 0",
+                "contribution": -0.1535,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "Education",
+                "label": "Education",
+                "value": "Lower secondary (up to Form 3)",
+                "contribution": 0.1463,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "MonthlyPayment",
+                "label": "Monthly instalment",
+                "value": "RM 881",
+                "contribution": 0.0901,
+                "effect": "increases risk"
+              }
+            ],
+            "derived": {
+              "monthly_payment_rm": 881.25,
+              "total_income_rm": 2800.0,
+              "loan_to_income": 10.0917,
+              "installment_to_income": 0.3147,
+              "liabilities_to_income": 0.4643
+            },
+            "warnings": [
+              "Loan amount / monthly income is above the training range and was capped at 10.09 for the model."
+            ],
+            "model": {
+              "model_file": "lendwise_model_production.joblib",
+              "train_years": [
+                2018,
+                2023
+              ],
+              "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+              "calibration_year_default_rate": 0.13783085861846353,
+              "thresholds": {
+                "approve_below": 0.18,
+                "reject_at_or_above": 0.36
+              },
+              "margin_of_conservatism": 0.0,
+              "fx_rate_myr_per_eur": 4.51,
+              "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+              "features": 34
+            }
+          },
+          "ok": true,
+          "duration_ms": 39
+        },
+        {
+          "step": 2,
+          "kind": "tool",
+          "name": "loan_calculator",
+          "input": {},
+          "output": {
+            "monthly_instalment_rm": 881.25,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 42300.0,
+            "total_interest_rm": 12300.0,
+            "total_income_rm": 2800.0,
+            "existing_repayments_rm": 1300.0,
+            "residual_income_rm": 618.75,
+            "debt_service_ratio": 0.779,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 1.65
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 3,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What are the requirements for affordability assessment and debt service ratio in personal financing?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "1 Introduction",
+                "page_start": 3,
+                "page_end": 3,
+                "similarity": 0.7809,
+                "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 10,
+                "page_end": 11,
+                "similarity": 0.7803,
+                "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.7787,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 9,
+                "similarity": 0.7734,
+                "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer’s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "11 Additional requirements on BNPL",
+                "page_start": 11,
+                "page_end": 12,
+                "similarity": 0.771,
+                "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer’s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer’s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer’s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer’s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM’s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.715,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 605
+        },
+        {
+          "step": 4,
+          "kind": "rules",
+          "name": "decision_rules",
+          "input": {
+            "probability_of_default": 0.1406,
+            "risk_band": "approve",
+            "debt_service_ratio": 0.779,
+            "residual_income_rm": 618.75
+          },
+          "output": {
+            "outcome": "review",
+            "reasons": [
+              "Debt service ratio: 77.9% (limit: at most 60%)",
+              "Income verification: income_unverified (limit: income verified)"
+            ],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "approve",
+                "value": "PD 14.1%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 618.75",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "review",
+                "value": "77.9%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 2,800.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "review",
+                "value": "income_unverified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "48 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 30,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 5,
+          "kind": "tool",
+          "name": "save_assessment",
+          "input": {
+            "explanation": "The application is placed in review because the debt service ratio of 77.9% exceeds the prototype assumption limit of 60% and the income verification status is unverified. The tool results do not support the customer's claim that the loan is easily affordable. The 12-month default probability is estimated at 14.1%, which falls into the approve risk band below 18%. The monthly instalment is RM 881.25 against a total income of RM 2,800.00, resulting in a residual income of RM 618.75. The loan tenure of 48 months complies with the maximum tenure of 120 months under paragraph 10.1 of BNM Personal Financing (2025) [p. 8]. The financial education requirement under paragraph 10.17 does not apply as the loan amount does not exceed RM 100,000 [BNM Personal Financing (2025), p. 10]. The officer should check the customer's existing liabilities and verify the declared income before proceeding."
+          },
+          "output": {
+            "saved": true,
+            "assessment_id": "9c4891a6af444c69b97e29702fc75b89"
+          },
+          "ok": true,
+          "duration_ms": 11
+        },
+        {
+          "step": 6,
+          "kind": "tool",
+          "name": "generate_pdf_report",
+          "input": {},
+          "output": {
+            "report_file": "9c4891a6af444c69b97e29702fc75b89.pdf"
+          },
+          "ok": true,
+          "duration_ms": 59
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 3
+    }
+  },
+  "what_if": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "policy_passages_found": true,
+      "record_in_mongodb": true,
+      "pdf_created": true,
+      "what_if": true
+    },
+    "response": {
+      "assessment_id": "79c886e3c4404682add4554e6210bc85",
+      "answer": "Recommendation: REVIEW.\n\nThe submitted loan application receives a review outcome. The default probability is 20.7%, which triggers a review because the limit to approve is below 18% and the limit to reject is from 36% (basis: Assumption). The main factors increasing risk are renting as living situation, the interest rate of 28.00%, the monthly instalment of RM 697, and the amount repaid on previous loans of RM 0. The debt service ratio is 38.0% (limit: at most 60%, basis: Assumption), residual income is RM 2,602.96 (limit: above RM 0, basis: Assumption), income against minimum wage is RM 4,200.00 (limit: at least RM 1,700 under the Minimum Wages Order 2024, basis: Assumption), income verification is verified, maximum tenure is 48 months (limit: at most 120 months under paragraph 10.1 [BNM Personal Financing (2025), p. 8]), and the financial education module requirement under paragraph 10.17 [BNM Personal Financing (2025), p. 10] (in effect from 1 January 2027 per paragraph 5.1 [BNM Personal Financing (2025), p. 5]) is met for this RM 20,000.00 loan.\n\nIf the loan were RM 10,000 over 24 months at 18%, the default probability would decrease to 7.5%, changing the outcome to approve, with a debt service ratio of 33.3% and a monthly instalment of RM 499.24.\n\nThe assessment has been saved and the PDF report generated. The officer should check the applicant's living situation, existing liabilities, and affordability buffers.",
+      "decision": {
+        "outcome": "review",
+        "reasons": [
+          "Default risk band: PD 20.7% (limit: approve below 18%, reject from 36%)"
+        ],
+        "checks": [
+          {
+            "rule": "Default risk band",
+            "result": "review",
+            "value": "PD 20.7%",
+            "limit": "approve below 18%, reject from 36%",
+            "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+            "is_assumption": true
+          },
+          {
+            "rule": "Residual income",
+            "result": "approve",
+            "value": "RM 2,602.96",
+            "limit": "above RM 0",
+            "source": "Assumption: repayments must not use up the whole income",
+            "is_assumption": true
+          },
+          {
+            "rule": "Debt service ratio",
+            "result": "approve",
+            "value": "38.0%",
+            "limit": "at most 60%",
+            "source": "Assumption: prototype limit, not taken from a BNM document",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income against minimum wage",
+            "result": "approve",
+            "value": "RM 4,200.00",
+            "limit": "at least RM 1,700",
+            "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+            "is_assumption": true
+          },
+          {
+            "rule": "Income verification",
+            "result": "approve",
+            "value": "income_verified",
+            "limit": "income verified",
+            "source": "Assumption: unverified income needs a manual check",
+            "is_assumption": true
+          },
+          {
+            "rule": "Maximum tenure",
+            "result": "approve",
+            "value": "48 months",
+            "limit": "at most 120 months",
+            "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+            "is_assumption": false
+          },
+          {
+            "rule": "Financial education module",
+            "result": "approve",
+            "value": "RM 20,000.00",
+            "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+            "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+            "is_assumption": false
+          }
+        ]
+      },
+      "prediction": {
+        "probability_of_default": 0.2074,
+        "risk_band": "review",
+        "base_probability": 0.1587,
+        "top_factors": [
+          {
+            "feature": "HomeOwnershipType",
+            "label": "Living situation",
+            "value": "Renting",
+            "contribution": 0.2109,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "Interest",
+            "label": "Interest rate",
+            "value": "28.00%",
+            "contribution": 0.1403,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "AmountOfPreviousLoansBeforeLoan",
+            "label": "Amount of previous loans",
+            "value": "RM 0",
+            "contribution": -0.1257,
+            "effect": "decreases risk"
+          },
+          {
+            "feature": "MonthlyPayment",
+            "label": "Monthly instalment",
+            "value": "RM 697",
+            "contribution": 0.0834,
+            "effect": "increases risk"
+          },
+          {
+            "feature": "PreviousRepaymentsBeforeLoan",
+            "label": "Amount repaid on previous loans",
+            "value": "RM 0",
+            "contribution": 0.0789,
+            "effect": "increases risk"
+          }
+        ],
+        "derived": {
+          "monthly_payment_rm": 697.04,
+          "total_income_rm": 4200.0,
+          "loan_to_income": 4.7619,
+          "installment_to_income": 0.166,
+          "liabilities_to_income": 0.2143
+        },
+        "warnings": [],
+        "model": {
+          "model_file": "lendwise_model_production.joblib",
+          "train_years": [
+            2018,
+            2023
+          ],
+          "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+          "calibration_year_default_rate": 0.13783085861846353,
+          "thresholds": {
+            "approve_below": 0.18,
+            "reject_at_or_above": 0.36
+          },
+          "margin_of_conservatism": 0.0,
+          "fx_rate_myr_per_eur": 4.51,
+          "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+          "features": 34
+        }
+      },
+      "affordability": {
+        "monthly_instalment_rm": 697.04,
+        "instalment_source": "annuity formula",
+        "total_repayment_rm": 33458.06,
+        "total_interest_rm": 13458.06,
+        "total_income_rm": 4200.0,
+        "existing_repayments_rm": 900.0,
+        "residual_income_rm": 2602.96,
+        "debt_service_ratio": 0.3802,
+        "minimum_wage_rm": 1700.0,
+        "income_to_minimum_wage": 2.47
+      },
+      "what_ifs": [
+        {
+          "loan_amount_rm": 10000.0,
+          "loan_duration_months": 24,
+          "interest_rate_percent": 18.0,
+          "probability_of_default": 0.0745,
+          "affordability": {
+            "monthly_instalment_rm": 499.24,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 11981.78,
+            "total_interest_rm": 1981.78,
+            "total_income_rm": 4200.0,
+            "existing_repayments_rm": 900.0,
+            "residual_income_rm": 2800.76,
+            "debt_service_ratio": 0.3332,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 2.47
+          },
+          "decision": {
+            "outcome": "approve",
+            "reasons": [],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "approve",
+                "value": "PD 7.4%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 2,800.76",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "approve",
+                "value": "33.3%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 4,200.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "approve",
+                "value": "income_verified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "24 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 10,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          }
+        }
+      ],
+      "policy_passages": [
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 10,
+          "page_end": 11,
+          "similarity": 0.7806
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.7778
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 9,
+          "similarity": 0.7771
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "1 Introduction",
+          "page_start": 3,
+          "page_end": 3,
+          "similarity": 0.7694
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "11 Additional requirements on BNPL",
+          "page_start": 11,
+          "page_end": 12,
+          "similarity": 0.7654
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.7062
+        }
+      ],
+      "saved": true,
+      "report_file": "79c886e3c4404682add4554e6210bc85.pdf",
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "predict_risk",
+          "input": {},
+          "output": {
+            "probability_of_default": 0.2074,
+            "risk_band": "review",
+            "base_probability": 0.1587,
+            "top_factors": [
+              {
+                "feature": "HomeOwnershipType",
+                "label": "Living situation",
+                "value": "Renting",
+                "contribution": 0.2109,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "Interest",
+                "label": "Interest rate",
+                "value": "28.00%",
+                "contribution": 0.1403,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "AmountOfPreviousLoansBeforeLoan",
+                "label": "Amount of previous loans",
+                "value": "RM 0",
+                "contribution": -0.1257,
+                "effect": "decreases risk"
+              },
+              {
+                "feature": "MonthlyPayment",
+                "label": "Monthly instalment",
+                "value": "RM 697",
+                "contribution": 0.0834,
+                "effect": "increases risk"
+              },
+              {
+                "feature": "PreviousRepaymentsBeforeLoan",
+                "label": "Amount repaid on previous loans",
+                "value": "RM 0",
+                "contribution": 0.0789,
+                "effect": "increases risk"
+              }
+            ],
+            "derived": {
+              "monthly_payment_rm": 697.04,
+              "total_income_rm": 4200.0,
+              "loan_to_income": 4.7619,
+              "installment_to_income": 0.166,
+              "liabilities_to_income": 0.2143
+            },
+            "warnings": [],
+            "model": {
+              "model_file": "lendwise_model_production.joblib",
+              "train_years": [
+                2018,
+                2023
+              ],
+              "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+              "calibration_year_default_rate": 0.13783085861846353,
+              "thresholds": {
+                "approve_below": 0.18,
+                "reject_at_or_above": 0.36
+              },
+              "margin_of_conservatism": 0.0,
+              "fx_rate_myr_per_eur": 4.51,
+              "fx_source": "ECB euro reference rate, 3 Dec 2026: 1 EUR = 4.51 MYR",
+              "features": 34
+            }
+          },
+          "ok": true,
+          "duration_ms": 28
+        },
+        {
+          "step": 2,
+          "kind": "tool",
+          "name": "loan_calculator",
+          "input": {},
+          "output": {
+            "monthly_instalment_rm": 697.04,
+            "instalment_source": "annuity formula",
+            "total_repayment_rm": 33458.06,
+            "total_interest_rm": 13458.06,
+            "total_income_rm": 4200.0,
+            "existing_repayments_rm": 900.0,
+            "residual_income_rm": 2602.96,
+            "debt_service_ratio": 0.3802,
+            "minimum_wage_rm": 1700.0,
+            "income_to_minimum_wage": 2.47
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 3,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What are the requirements for personal financing affordability and debt service ratio?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 10,
+                "page_end": 11,
+                "similarity": 0.7806,
+                "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.7778,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 9,
+                "similarity": 0.7771,
+                "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer’s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "1 Introduction",
+                "page_start": 3,
+                "page_end": 3,
+                "similarity": 0.7694,
+                "text": "[page 3]\n1 Introduction\n1.1 A credit market that functions effectively contributes significant benefits to the\neconomy, helping financial consumers capitalise on economic opportunities\nand build wealth, and businesses to grow and create jobs.\n1.2 With intense competition in the retail credit market, changes are being observed\nin the lending practices of credit providers in the personal financing segment\nwhich are contributing to unaffordable borrowing by households. Of specific\nconcern, there has been the emergence of new financing products that give the\nappearance of affordable borrowing but actually encourage the imprudent\naccumulation of debt that financial consumers cannot really afford without\nsignificant risk of hardship over the duration of the financing facility due to\ninadequate financial buffers.\n1.3 While financial service providers (FSPs) are already required to conduct\nsuitability and affordability assessments for each new and additional financing\nfacility offered to financial consumers, more specific requirements are\nnecessary to prevent unhealthy developments in the personal financing\nsegment."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "11 Additional requirements on BNPL",
+                "page_start": 11,
+                "page_end": 12,
+                "similarity": 0.7654,
+                "text": "[page 11]\n11 Additional requirements on BNPL\nS 11.1 Prior to granting BNPL to a financial consumer, a FSP shall assess the\nfinancial consumer’s ability to make full repayment of the BNPL without\nresulting in the financial consumer undergoing undue financial hardship. At a\nminimum, the FSP must consider the financial consumer’s repayment history\non existing credit facilities.\nS 11.2 For a financial consumer who does not have any credit repayment history, a\nFSP shall evaluate the financial consumer’s repayment history on other\nrecurring payment obligations, such as utility or telecommunication bills.\nS 11.3 A FSP shall not offer a BNPL facility to financial consumers who have been\ndeclared bankrupt5.\nAffordability assessment\nS 11.4 For a financial consumer who has a cumulative BNPL credit limit6 of RM1,500\nor above, a FSP is required to conduct an affordability assessment to\nascertain the financial consumer’s ability to fully repay the new BNPL facility\nby observing a prudent debt service ratio as specified in the Policy Document\non Responsible Financing.\nG 11.5 In ascertaining the cumulative BNPL credit limit of a financial consumer, a\nFSP may refer to CCRIS for BNPL granted by other CCRIS participating\ninstitutions.\n4\nAn example of a financial consumer of higher risk is an individual who meets the vulnerable consumer definition\nunder BNM’s policy document on Fair Treatment of Financial Consumers. In particular, a financial consumer\nwho has an inadequate level of financial literacy or experience in using financial services or products.\n5\nThe restriction does not apply to financial consumers who have been discharged from bankruptcy.\n6\nThis refers to the total credit limits on BNPL granted to a financial consumer by all BNPL providers, including\nthe FSP.\n[page 12]\nG 11.6 For BNPL granted by other providers not covered by CCRIS, the FSP may\nrequest for the financial consumer to declare information on their credit limit\nor may refer to other credit reporting agencies for such information."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.7062,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 486
+        },
+        {
+          "step": 4,
+          "kind": "tool",
+          "name": "what_if_scenario",
+          "input": {
+            "loan_duration_months": 24,
+            "interest_rate_percent": 18,
+            "loan_amount_rm": 10000
+          },
+          "output": {
+            "loan_amount_rm": 10000.0,
+            "loan_duration_months": 24,
+            "interest_rate_percent": 18.0,
+            "probability_of_default": 0.0745,
+            "affordability": {
+              "monthly_instalment_rm": 499.24,
+              "instalment_source": "annuity formula",
+              "total_repayment_rm": 11981.78,
+              "total_interest_rm": 1981.78,
+              "total_income_rm": 4200.0,
+              "existing_repayments_rm": 900.0,
+              "residual_income_rm": 2800.76,
+              "debt_service_ratio": 0.3332,
+              "minimum_wage_rm": 1700.0,
+              "income_to_minimum_wage": 2.47
+            },
+            "decision": {
+              "outcome": "approve",
+              "reasons": [],
+              "checks": [
+                {
+                  "rule": "Default risk band",
+                  "result": "approve",
+                  "value": "PD 7.4%",
+                  "limit": "approve below 18%, reject from 36%",
+                  "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                  "is_assumption": true
+                },
+                {
+                  "rule": "Residual income",
+                  "result": "approve",
+                  "value": "RM 2,800.76",
+                  "limit": "above RM 0",
+                  "source": "Assumption: repayments must not use up the whole income",
+                  "is_assumption": true
+                },
+                {
+                  "rule": "Debt service ratio",
+                  "result": "approve",
+                  "value": "33.3%",
+                  "limit": "at most 60%",
+                  "source": "Assumption: prototype limit, not taken from a BNM document",
+                  "is_assumption": true
+                },
+                {
+                  "rule": "Income against minimum wage",
+                  "result": "approve",
+                  "value": "RM 4,200.00",
+                  "limit": "at least RM 1,700",
+                  "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                  "is_assumption": true
+                },
+                {
+                  "rule": "Income verification",
+                  "result": "approve",
+                  "value": "income_verified",
+                  "limit": "income verified",
+                  "source": "Assumption: unverified income needs a manual check",
+                  "is_assumption": true
+                },
+                {
+                  "rule": "Maximum tenure",
+                  "result": "approve",
+                  "value": "24 months",
+                  "limit": "at most 120 months",
+                  "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                  "is_assumption": false
+                },
+                {
+                  "rule": "Financial education module",
+                  "result": "approve",
+                  "value": "RM 10,000.00",
+                  "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                  "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                  "is_assumption": false
+                }
+              ]
+            }
+          },
+          "ok": true,
+          "duration_ms": 25
+        },
+        {
+          "step": 5,
+          "kind": "rules",
+          "name": "decision_rules",
+          "input": {
+            "probability_of_default": 0.2074,
+            "risk_band": "review",
+            "debt_service_ratio": 0.3802,
+            "residual_income_rm": 2602.96
+          },
+          "output": {
+            "outcome": "review",
+            "reasons": [
+              "Default risk band: PD 20.7% (limit: approve below 18%, reject from 36%)"
+            ],
+            "checks": [
+              {
+                "rule": "Default risk band",
+                "result": "review",
+                "value": "PD 20.7%",
+                "limit": "approve below 18%, reject from 36%",
+                "source": "LendWise model thresholds, based on an assumed 5:1 cost ratio",
+                "is_assumption": true
+              },
+              {
+                "rule": "Residual income",
+                "result": "approve",
+                "value": "RM 2,602.96",
+                "limit": "above RM 0",
+                "source": "Assumption: repayments must not use up the whole income",
+                "is_assumption": true
+              },
+              {
+                "rule": "Debt service ratio",
+                "result": "approve",
+                "value": "38.0%",
+                "limit": "at most 60%",
+                "source": "Assumption: prototype limit, not taken from a BNM document",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income against minimum wage",
+                "result": "approve",
+                "value": "RM 4,200.00",
+                "limit": "at least RM 1,700",
+                "source": "Minimum Wages Order 2024 sets RM 1,700; sending lower incomes to review is an assumption",
+                "is_assumption": true
+              },
+              {
+                "rule": "Income verification",
+                "result": "approve",
+                "value": "income_verified",
+                "limit": "income verified",
+                "source": "Assumption: unverified income needs a manual check",
+                "is_assumption": true
+              },
+              {
+                "rule": "Maximum tenure",
+                "result": "approve",
+                "value": "48 months",
+                "limit": "at most 120 months",
+                "source": "Paragraph 10.1 [BNM Personal Financing (2025), p. 8]",
+                "is_assumption": false
+              },
+              {
+                "rule": "Financial education module",
+                "result": "approve",
+                "value": "RM 20,000.00",
+                "limit": "completed module needed above RM 100,000 from 1 Jan 2027",
+                "source": "Paragraph 10.17 [BNM Personal Financing (2025), p. 10], in effect from 1 January 2027 (paragraph 5.1)",
+                "is_assumption": false
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 0
+        },
+        {
+          "step": 6,
+          "kind": "tool",
+          "name": "save_assessment",
+          "input": {
+            "explanation": "The submitted loan application for RM 20,000 over 48 months at 28.0% interest resulted in a review outcome. The default probability is 20.74%, which falls into the review band (approve below 18%, reject at or above 36%, basis: Assumption). Main risk factors include renting as living situation, an interest rate of 28.00%, a monthly instalment of RM 697.04, and zero previous repayments. The debt service ratio is 38.02% (limit: at most 60%, basis: Assumption) and residual income is RM 2,602.96 (limit: above RM 0, basis: Assumption), both meeting affordability criteria. Under the what-if scenario (RM 10,000 over 24 months at 18%), the default probability drops to 7.45%, changing the outcome to approve, with a debt service ratio of 33.32% and a monthly instalment of RM 499.24. Policy references: BNM Personal Financing (2025) paragraph 10.1 (maximum tenure of 10 years, p. 8) and paragraph 10.17 (financial education module, p. 10, in effect from 1 January 2027 per paragraph 5.1, p. 5)."
+          },
+          "output": {
+            "saved": true,
+            "assessment_id": "79c886e3c4404682add4554e6210bc85"
+          },
+          "ok": true,
+          "duration_ms": 11
+        },
+        {
+          "step": 7,
+          "kind": "tool",
+          "name": "generate_pdf_report",
+          "input": {},
+          "output": {
+            "report_file": "79c886e3c4404682add4554e6210bc85.pdf"
+          },
+          "ok": true,
+          "duration_ms": 80
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 4
+    }
+  },
+  "policy_question": {
+    "passed": true,
+    "checks": {
+      "outcome": true,
+      "all_expected_tools_called": true,
+      "no_unexpected_tools": true,
+      "no_failed_tool_calls": true,
+      "no_warnings": true,
+      "nothing_recorded": true,
+      "cites_expected_page": true
+    },
+    "response": {
+      "assessment_id": "a0b971a81a5f430081ca63715696a538",
+      "answer": "The maximum tenure for a personal financing product shall not exceed 10 years [BNM Personal Financing (2025), p. 8]. This requirement also applies to the restructuring or rescheduling of existing personal financing facilities that involve an increase in the amount of financing [BNM Personal Financing (2025), p. 8]. However, it does not apply to existing personal financing products restructured or rescheduled based on the specific circumstances of a financial consumer, such as a distressed borrower, provided there is no increase in the financing amount [BNM Personal Financing (2025), p. 8].",
+      "decision": null,
+      "prediction": null,
+      "affordability": null,
+      "what_ifs": [],
+      "policy_passages": [
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 8,
+          "similarity": 0.8285
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 8,
+          "page_end": 9,
+          "similarity": 0.7792
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "3 Applicability",
+          "page_start": 3,
+          "page_end": 4,
+          "similarity": 0.746
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 10,
+          "page_end": 11,
+          "similarity": 0.745
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "10 General requirements",
+          "page_start": 9,
+          "page_end": 10,
+          "similarity": 0.7444
+        },
+        {
+          "document": "BNM Personal Financing (2025)",
+          "section": "5 Effective date",
+          "page_start": 5,
+          "page_end": 5,
+          "similarity": 0.7334
+        }
+      ],
+      "saved": false,
+      "report_file": null,
+      "trace": [
+        {
+          "step": 1,
+          "kind": "tool",
+          "name": "retrieve_policy",
+          "input": {
+            "question": "What is the maximum tenure for a personal financing product, and does it apply to rescheduled loans?"
+          },
+          "output": {
+            "covered": true,
+            "passages": [
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 8,
+                "similarity": 0.8285,
+                "text": "[page 8]\n10 General requirements\nMaximum tenure\nS 10.1 The tenure of a personal financing product shall not exceed 10 years. This\nrequirement applies to all new and additional personal financing applications\nreceived from the effective date of this Policy Document. The requirement also\napplies to the restructuring or rescheduling of existing personal financing\nfacilities which involve an increase in the amount of financing.\nS 10.2 Paragraph 10.1 does not apply to existing personal financing products which\nare restructured or rescheduled based on the specific circumstances of a\nfinancial consumer (e.g. distressed borrower), provided that the restructuring\nor rescheduling does not involve an increase in the amount of financing.\nS 10.3 A FSP shall treat the following types of financing offered under a home\nfinancing product for personal, domestic or household purposes, as a\npersonal financing product -\n(a) additional financing amount in excess of an outstanding home financing\namount being refinanced;\n(b) additional financing that, when combined with the remaining outstanding\nbalance of the financial consumer’s home financing, exceeds the original\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 8,
+                "page_end": 9,
+                "similarity": 0.7792,
+                "text": "[page 8]\nhome financing amount; and\n(c) financing secured by an unencumbered property.\nS 10.4 For the types of financing specified under paragraph 10.3, a FSP shall ensure\nthe computation of the debt service ratio (DSR) and the contractual monthly\nrepayment period shall not exceed 10 years.\nS 10.5 The requirements in paragraphs 10.3 and 10.4 do not apply to the following -\n(a) additional financing taken under a home financing product to be used\nsolely for renovation, mortgage reducing term assurance/takaful, legal\nfees, or for education or business purposes as specified under\nparagraph 3.2;\n(b) additional financing offered under a home financing where -\n[page 9]\n(i) the financial consumer has paid down the home financing - the\nnew financing amount and the outstanding balance does not\nexceed the original home financing amount and the tenure for the\nnew financing does not exceed the remaining tenure of the original\nhome financing tenure; or\n(ii) the financing is up to the amount that has been pre-paid based on\nthe financial consumer’s repayment schedule or where extra\nrepayments were made by the financial consumer in advance.\nS 10.6 For additional financing offered under a home financing product in relation to\nparagraph 10.5, the FSP shall take reasonable steps to verify the actual\npurpose of the financing, including by requesting the relevant supporting\ndocuments from the financial consumer prior to treating the additional\nfinancing as home financing.\nReporting requirements\nS 10.7 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "3 Applicability",
+                "page_start": 3,
+                "page_end": 4,
+                "similarity": 0.746,
+                "text": "[page 3]\n3 Applicability\n3.1 This Policy Document is applicable to -\n(a) a FSP as defined in paragraph 6.2;\n(b) with respect to paragraphs 9 and 10, a FSP as defined in paragraph 6.2\nthat offers a personal financing product as defined in paragraph 6.2(a);\nand\n[page 4]\n(c) with respect to paragraph 11, a FSP as defined in paragraph 6.2 that\noffers a personal financing product as defined in paragraph 6.2(b)1.\n3.2 This Policy Document is not applicable to any of the following financing\nproducts -\n(a) financing for the purchase of residential and non-residential property;\n(b) vehicle financing;\n(c) credit card and credit card-i, including an easy payment plan using the\nsame credit limit;\n(d) charge card and charge card-i;\n(e) overdraft and revolving credit facilities with no fixed repayment or payment\ntenure;\n(f) micro-financing product or financing to a sole proprietor for purposes of its\nbusiness;\n(g) financing for the purchase of securities2;\n(h) financing granted to employees of FSPs;\n(i) pawnbroking or Ar-Rahnu; and\n(j) financing for education purposes.\n3.3 A personal financing product for which the mode of repayment is facilitated\nthrough a salary deduction scheme is included within the scope of this Policy\nDocument."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 10,
+                "page_end": 11,
+                "similarity": 0.745,
+                "text": "[page 10]\nbased on affordability assessment, that the financial consumer has the\ncapacity to repay the personal financing.\nG 10.15 The prohibition in paragraph 10.14 does not extend to sending promotional\nmaterials or informing pre-selected financial consumers of new personal\nfinancing products.\nS 10.16 A FSP is prohibited from offering any personal financing product where the\ntotal or bulk of repayments, whether principal only or principal plus\ninterest/profit, is due only at the end of the financing tenure and is to be repaid\nfrom the retirement funds of the financial consumer. Retirement funds include\nthe Employees Provident Fund, pensions and gratuity payments.\nFinancial education\nS 10.17 To assist financial consumers in making prudent and smart financial\ndecisions, a FSP shall ensure that financial consumers attend and complete\n[page 11]\na financial education module by the FSP or Agensi Kaunseling dan\nPengurusan Kredit prior to applying for any new personal financing product\nfor which the financing amount exceeds RM100,000.\nG 10.18 A FSP may also encourage financial consumers who are assessed to be of\nhigher risk4\nto attend and complete a financial education module prior to\napplying for any new personal financing product."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "10 General requirements",
+                "page_start": 9,
+                "page_end": 10,
+                "similarity": 0.7444,
+                "text": "[page 9]\ndescribed in paragraph 10.3(a) as -\n(a) a sub-account of the financial consumer’s housing loan or financing\nfacility in the Central Credit Reference Information System (CCRIS); and\n(b) a facility named “Personal Loan under Refinancing (Secured against\nProperty)”.\nS 10.8 A FSP shall report the financing offered under a home financing product\ndescribed in paragraph 10.3(b) as -\n(a) a sub-account of the financial consumer’s original housing loan or\nfinancing facility in CCRIS; and\n(b) a facility named “Personal Loan through Top-up (Secured against\nProperty)”.\nS 10.9 A FSP shall report all financing as described in paragraph 10.3(c) as a facility\nin CCRIS named “Personal Loan Secured against Unencumbered Property”.\nG 10.10 For the avoidance of doubt, there are no changes in the capital treatment on\nthe financing offered under paragraph 10.3, where a FSP is expected to\ncontinue to apply real estate or residential mortgage risk-weights, where\nrelevant, on these secured exposures.\nProhibition of flat rate and/or Rule of 78 method\nS 10.11 A FSP is prohibited from offering personal financing where the interest/profit\ncharge is computed using flat rate and/or Rule of 78 method.\n[page 10]\nG 10.12 For the avoidance of doubt, with respect to paragraph 10.11, a FSP may offer\npersonal financing with any of the following features -\n(a) with a fixed rate or a floating rate; or\n(b) where the interest/profit is charged on the outstanding balance of\nprincipal remaining, after deducting from the original principal the total\npayments made by or on behalf of the financial consumer which are\nappropriated to the principal."
+              },
+              {
+                "document": "BNM Personal Financing (2025)",
+                "section": "5 Effective date",
+                "page_start": 5,
+                "page_end": 5,
+                "similarity": 0.7334,
+                "text": "[page 5]\n5 Effective date\n5.1 This Policy Document comes into effect on 30 September 2025, except for the\nfollowing paragraphs, which will come into effect on 1 January 2027 -\n(a) paragraphs 10.3 to 10.13; and\n(b) paragraphs 10.17 to 10.18."
+              }
+            ]
+          },
+          "ok": true,
+          "duration_ms": 420
+        }
+      ],
+      "warnings": [],
+      "llm_calls": 2
+    }
+  }
+}

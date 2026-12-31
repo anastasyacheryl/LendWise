@@ -1,0 +1,78 @@
+{
+  "AppliedAmount": {
+    "low": 291.2851999999997,
+    "high": 10630.0
+  },
+  "Amount": {
+    "low": 212.0,
+    "high": 10630.0
+  },
+  "MonthlyPayment": {
+    "low": 0.0,
+    "high": 490.5032000000001
+  },
+  "IncomeFromPrincipalEmployer": {
+    "low": 0.0,
+    "high": 3600.0
+  },
+  "IncomeFromPension": {
+    "low": 0.0,
+    "high": 304.0
+  },
+  "IncomeFromFamilyAllowance": {
+    "low": 0.0,
+    "high": 104.0
+  },
+  "IncomeFromSocialWelfare": {
+    "low": 0.0,
+    "high": 0.0
+  },
+  "IncomeFromLeavePay": {
+    "low": 0.0,
+    "high": 0.0
+  },
+  "IncomeFromChildSupport": {
+    "low": 0.0,
+    "high": 0.0
+  },
+  "IncomeOther": {
+    "low": 0.0,
+    "high": 525.0
+  },
+  "IncomeTotal": {
+    "low": 343.0,
+    "high": 9500.0
+  },
+  "LiabilitiesTotal": {
+    "low": 0.0,
+    "high": 2344.6464000000037
+  },
+  "FreeCash": {
+    "low": 0.0,
+    "high": 1223.9928000000002
+  },
+  "DebtToIncome": {
+    "low": 0.0,
+    "high": 64.30820000000007
+  },
+  "AmountOfPreviousLoansBeforeLoan": {
+    "low": 0.0,
+    "high": 21454.399999999994
+  },
+  "PreviousRepaymentsBeforeLoan": {
+    "low": 0.0,
+    "high": 8239.845600000019
+  },
+  "loan_to_income": {
+    "low": 0.08833333333333333,
+    "high": 10.091708388997866
+  },
+  "installment_to_income": {
+    "low": 0.0,
+    "high": 0.3830247274846984
+  },
+  "liabilities_to_income": {
+    "low": 0.0,
+    "high": 1.2702728035756974
+  }
+}

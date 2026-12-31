@@ -1,0 +1,10 @@
+# Build context of the backend image. Everything is excluded unless it is listed here,
+# so .env, data/, reports and notebooks can never be copied by accident.
+*
+!backend/requirements.txt
+!backend/app
+!backend/storage/chroma
+!models/lendwise_model_production.joblib
+!models/clip_bounds.json
+**/__pycache__
+**/.env*

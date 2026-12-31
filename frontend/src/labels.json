@@ -1,0 +1,60 @@
+{
+  "verification_type": {
+    "income_unverified": "Not checked",
+    "income_unverified_phone_checked": "Checked by phone only",
+    "income_verified": "Income confirmed",
+    "income_and_expenses_verified": "Income and expenses confirmed"
+  },
+  "education": {
+    "primary": "Primary school",
+    "basic": "Lower secondary (up to Form 3)",
+    "secondary": "Secondary school (SPM / STPM)",
+    "vocational": "Vocational or skills certificate",
+    "higher": "College or university"
+  },
+  "occupation_area": {
+    "administrative": "Office or administration",
+    "civil_service_and_military": "Government or military",
+    "education": "Education",
+    "healthcare_and_social_help": "Healthcare or social work",
+    "retail_and_wholesale": "Shop or sales",
+    "hospitality_and_catering": "Hotel, restaurant or catering",
+    "info_and_telecom": "IT or telecom",
+    "finance_and_insurance": "Banking, finance or insurance",
+    "construction": "Construction",
+    "processing": "Factory or manufacturing",
+    "transport_and_warehousing": "Transport or delivery",
+    "other": "Other",
+    "mining": "Mining",
+    "energy": "Energy",
+    "utilities": "Utilities",
+    "real_estate": "Real estate",
+    "research": "Research",
+    "art_and_entertainment": "Art and entertainment",
+    "agriculture_forestry_fishing": "Agriculture, forestry or fishing"
+  },
+  "home_ownership": {
+    "owner": "Owns home, no home loan",
+    "mortgage": "Owns home, with home loan",
+    "tenant_furnished": "Renting",
+    "living_with_parents": "Living with parents",
+    "other": "Other",
+    "tenant_unfurnished": "Renting, unfurnished",
+    "homeless": "Homeless",
+    "council_house": "Council house",
+    "joint_tenant": "Joint tenant",
+    "joint_ownership": "Joint ownership",
+    "owner_with_encumbrance": "Owner with encumbrance"
+  },
+  "employment_duration": {
+    "UpTo1Year": "Less than 1 year",
+    "UpTo2Years": "1 to 3 years",
+    "UpTo5Years": "3 to 5 years",
+    "MoreThan5Years": "More than 5 years",
+    "Retiree": "Retired",
+    "Other": "Other",
+    "TrialPeriod": "Trial period",
+    "UpTo3Years": "2 to 3 years",
+    "UpTo4Years": "3 to 4 years"
+  }
+}

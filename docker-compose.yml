@@ -1,0 +1,46 @@
+# LendWise: frontend, backend and MongoDB. Start with: docker compose up -d
+# The images are pulled from Docker Hub. GEMINI_API_KEY comes from the .env file next to this file.
+# They are built for amd64. The platform lines let Apple Silicon computers run them through emulation.
+name: lendwise
+
+services:
+  frontend:
+    image: anastasyacheryl/lendwise-frontend:1.2.4
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  backend:
+    image: anastasyacheryl/lendwise-backend:1.2.0
+    platform: linux/amd64
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      MONGODB_URI: mongodb://mongodb:27017
+    ports:
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    volumes:
+      - report_data:/data/reports
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:8.0
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 10s
+      start_period: 30s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  report_data:

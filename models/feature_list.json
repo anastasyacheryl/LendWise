@@ -1,0 +1,43 @@
+{
+  "numeric": [
+    "ApplicationSignedHour",
+    "ApplicationSignedWeekday",
+    "AppliedAmount",
+    "Amount",
+    "Interest",
+    "LoanDuration",
+    "MonthlyPayment",
+    "IncomeFromPrincipalEmployer",
+    "IncomeFromPension",
+    "IncomeFromFamilyAllowance",
+    "IncomeFromSocialWelfare",
+    "IncomeFromLeavePay",
+    "IncomeFromChildSupport",
+    "IncomeOther",
+    "IncomeTotal",
+    "ExistingLiabilities",
+    "LiabilitiesTotal",
+    "RefinanceLiabilities",
+    "DebtToIncome",
+    "FreeCash",
+    "NoOfPreviousLoansBeforeLoan",
+    "AmountOfPreviousLoansBeforeLoan",
+    "PreviousRepaymentsBeforeLoan",
+    "PreviousEarlyRepaymentsCountBeforeLoan",
+    "loan_to_income",
+    "installment_to_income",
+    "liabilities_to_income"
+  ],
+  "categorical": [
+    "VerificationType",
+    "Education",
+    "OccupationArea",
+    "HomeOwnershipType",
+    "EmploymentDurationCurrentEmployer"
+  ],
+  "binary": [
+    "NewCreditCustomer",
+    "has_previous_loans"
+  ],
+  "drop_country_features": true
+}

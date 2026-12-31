@@ -1,0 +1,4 @@
+band,loans,share,actual_default_rate,mean_pd
+approve,26726,0.7843,0.1111,0.0798
+review,6522,0.1914,0.2125,0.225
+reject,830,0.0244,0.4108,0.4351

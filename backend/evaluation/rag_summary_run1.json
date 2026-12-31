@@ -1,0 +1,13 @@
+{
+  "answer_model": "gemini-3.5-flash-lite",
+  "judge_model": "gemini-3.6-flash",
+  "embedding_model": "gemini-embedding-2",
+  "top_k": 5,
+  "min_similarity": 0.62,
+  "questions": 10,
+  "retrieval_hit_rate": "8/8",
+  "mean_page_recall": 1.0,
+  "faithful_claims": "12/12",
+  "correct_answerable": "6/8",
+  "correct_refusals": "2/2"
+}

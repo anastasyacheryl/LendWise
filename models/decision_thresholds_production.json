@@ -1,0 +1,14 @@
+{
+  "approve_below": 0.18,
+  "reject_at_or_above": 0.36,
+  "moc_logit_shift": 0.0,
+  "moc_note": "MoC tested (candidate 0.3029) but not used: worse Brier and cost in backtest",
+  "train_years": [
+    2018,
+    2023
+  ],
+  "calibration": "Platt on out-of-fold 2023 predictions (5 folds)",
+  "calibration_year_default_rate": 0.1378,
+  "cost_fn": 5.0,
+  "cost_fp": 1.0
+}

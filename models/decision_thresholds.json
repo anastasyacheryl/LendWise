@@ -1,0 +1,7 @@
+{
+  "approve_below": 0.16,
+  "reject_at_or_above": 0.32,
+  "calibration": "Platt on out-of-fold 2021 predictions (5 folds)",
+  "cost_fn": 5.0,
+  "cost_fp": 1.0
+}

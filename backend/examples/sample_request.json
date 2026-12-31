@@ -1,0 +1,16 @@
+{
+  "loan_amount_rm": 15000,
+  "loan_duration_months": 36,
+  "interest_rate_percent": 18.5,
+  "income_salary_rm": 4500,
+  "monthly_liabilities_rm": 600,
+  "existing_liabilities_count": 2,
+  "previous_loans_count": 1,
+  "previous_loans_amount_rm": 5000,
+  "previous_repayments_rm": 5200,
+  "verification_type": "income_verified",
+  "education": "higher",
+  "home_ownership": "tenant_unfurnished",
+  "employment_duration": "UpTo5Years",
+  "signed_at": "2026-12-21T10:30:00+08:00"
+}

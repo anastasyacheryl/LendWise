@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data (Bondora loan data and checkpoints, about 500 MB; keep out of Git)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / React
+node_modules/
+frontend/build/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
+
+# Local notes for Claude Code
+CLAUDE.md
+
+# RAG index (rebuild with: python -m app.rag.build_index)
+backend/storage/
