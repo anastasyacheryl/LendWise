@@ -74,7 +74,17 @@ The API documentation is available at http://localhost:8000/docs. The app has no
 | `frontend/` | React app ([README](frontend/README.md)) |
 | `docs/` | The three BNM policy documents and the charts from the notebook |
 
-The [Bondora P2P Loans dataset from Kaggle](https://www.kaggle.com/datasets/marcobeyer/bondora-p2p-loans) is not included in this project.
+## Run the notebook again (optional)
+The app does not need the dataset, because the trained model is already in the Docker image. All notebook outputs are saved, so you can read the notebook without running it.
+
+To run it again:
+
+1. Download the [Bondora P2P Loans dataset from Kaggle](https://www.kaggle.com/datasets/marcobeyer/bondora-p2p-loans). It is not in this repository because it is about 230 MB, which is above GitHub's file size limit.
+2. Save it as `data/LoanData.csv`.
+3. From this folder, run `pip install -r backend/requirements.txt jupyter matplotlib seaborn xgboost`.
+4. Start the app, because section 2b.5 of the notebook calls its API. Then run all cells from the `notebooks/` folder.
+
+This overwrites the result files in `models/` and `docs/figures/`.
 
 ## Build the images from source
 The policy index at `backend/storage/chroma` is not included in Git. First, create it by following the [backend README](backend/README.md); this step uses Gemini quota. Then, from this folder, run:
