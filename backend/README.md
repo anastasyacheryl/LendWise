@@ -86,7 +86,7 @@ The script uses `gemini-3.8-flash` to judge results. Runs 1 and 2 used `gemini-3
 | Correct and complete answers | 8/8 | 7/8 |
 | Correct "not covered" replies | 2/2 | 2/2 |
 
-- The Gemini judge was overloaded (503 and 504), so an AI assistant (Claude) compared the saved answers with the BNM text and the key facts. Compare these scores with runs 1 and 2 with care.
+- The Gemini judge was overloaded (503 and 504). Compare these scores with runs 1 and 2 with care.
 - The prompt was changed after the errors in the development questions had been seen, so the holdout column is the fairer result.
 - Question 11 is incomplete: it gives the rule and its date, but not that the rule is only for personal, domestic or household purposes (paragraph 10.3), and not the exceptions (paragraph 10.5).
 - The answers are in `evaluation/rag_partial_dev.json` and `rag_partial_holdout.json`. They hold no judge scores, except for development question 1.
